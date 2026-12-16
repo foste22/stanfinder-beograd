@@ -1,11 +1,11 @@
 {
   "meta": {
-    "updated_at": "2026-12-11T02:56:49.760933+01:00",
+    "updated_at": "2026-12-16T19:51:30.406514+01:00",
     "max_price_eur": 400,
     "max_average_minutes": 60,
     "max_single_trip_minutes": 75,
-    "accepted_count": 2090,
-    "new_accepted_this_run": 14,
+    "accepted_count": 2116,
+    "new_accepted_this_run": 26,
     "sources": [
       "4zida",
       "nekretnine_rs",
@@ -15,18 +15,18 @@
     "pipeline_stats": {
       "4zida": {
         "candidates": 20,
-        "known_skipped": 10,
+        "known_skipped": 0,
         "retry_backoff_skipped": 0,
-        "unseen_selected": 10,
-        "parsed_ok": 10,
+        "unseen_selected": 12,
+        "parsed_ok": 12,
         "no_photos": 0,
         "over_price": 0,
-        "geocoded_or_coords": 9,
-        "missing_coords": 1,
+        "geocoded_or_coords": 5,
+        "missing_coords": 7,
         "route_insufficient": 0,
         "over_average": 3,
         "over_single": 0,
-        "accepted": 6
+        "accepted": 2
       },
       "nekretnine_rs": {
         "candidates": 0,
@@ -44,30 +44,30 @@
         "accepted": 0
       },
       "halo_oglasi": {
-        "candidates": 108,
-        "known_skipped": 49,
-        "retry_backoff_skipped": 12,
-        "unseen_selected": 47,
-        "parsed_ok": 47,
+        "candidates": 100,
+        "known_skipped": 28,
+        "retry_backoff_skipped": 7,
+        "unseen_selected": 60,
+        "parsed_ok": 60,
         "no_photos": 0,
         "over_price": 0,
-        "geocoded_or_coords": 10,
-        "missing_coords": 37,
+        "geocoded_or_coords": 26,
+        "missing_coords": 34,
         "route_insufficient": 0,
         "over_average": 2,
         "over_single": 0,
-        "accepted": 8
+        "accepted": 24
       },
       "oglasi_rs": {
         "candidates": 24,
         "known_skipped": 0,
-        "retry_backoff_skipped": 13,
+        "retry_backoff_skipped": 6,
         "unseen_selected": 10,
         "parsed_ok": 10,
         "no_photos": 0,
-        "over_price": 10,
+        "over_price": 9,
         "geocoded_or_coords": 0,
-        "missing_coords": 0,
+        "missing_coords": 1,
         "route_insufficient": 0,
         "over_average": 0,
         "over_single": 0,
@@ -75,8 +75,8 @@
       }
     },
     "total_by_source": {
-      "4zida": 635,
-      "halo_oglasi": 1336,
+      "4zida": 637,
+      "halo_oglasi": 1360,
       "oglasi_rs": 115,
       "nekretnine_rs": 4
     },
@@ -162,7 +162,7 @@
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-10-16T16:01:42.926749+02:00",
       "last_seen_in_search_at": "2026-10-19T08:59:13.085194+02:00",
-      "last_active_check_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
       "last_gallery_refresh_at": "2026-10-16T16:01:42.926749+02:00"
     },
     {
@@ -234,7 +234,7 @@
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-11-30T01:53:33.819934+01:00",
       "last_seen_in_search_at": "2026-12-06T20:11:51.991774+01:00",
-      "last_active_check_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
       "last_gallery_refresh_at": "2026-11-30T01:53:33.819934+01:00"
     },
     {
@@ -306,7 +306,7 @@
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-10-01T17:43:20.365547+02:00",
       "last_seen_in_search_at": "2026-10-02T13:24:05.072199+02:00",
-      "last_active_check_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
       "last_gallery_refresh_at": "2026-10-01T17:43:20.365547+02:00"
     },
     {
@@ -399,7 +399,7 @@
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-10-01T22:35:14.576810+02:00",
       "last_seen_in_search_at": "2026-10-02T02:10:19.277821+02:00",
-      "last_active_check_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
       "last_gallery_refresh_at": "2026-10-01T22:35:14.576810+02:00"
     },
     {
@@ -470,7 +470,7 @@
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-09-25T14:20:38.019421+02:00",
       "last_seen_in_search_at": "2026-10-01T17:43:20.365547+02:00",
-      "last_active_check_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
       "last_gallery_refresh_at": "2026-09-25T14:20:38.019421+02:00"
     },
     {
@@ -542,7 +542,7 @@
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-09-19T20:49:08.615990+02:00",
       "last_seen_in_search_at": "2026-10-19T16:35:46.442091+02:00",
-      "last_active_check_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
       "last_gallery_refresh_at": "2026-09-19T20:49:08.615990+02:00"
     },
     {
@@ -614,7 +614,7 @@
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-11-12T17:20:46.018440+01:00",
       "last_seen_in_search_at": "2026-11-16T17:04:06.669747+01:00",
-      "last_active_check_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
       "last_gallery_refresh_at": "2026-11-12T17:20:46.018440+01:00"
     },
     {
@@ -674,7 +674,7 @@
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-10-13T01:35:06.707370+02:00",
       "last_seen_in_search_at": "2026-10-15T11:21:12.149959+02:00",
-      "last_active_check_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
       "last_gallery_refresh_at": "2026-10-13T01:35:06.707370+02:00"
     },
     {
@@ -737,7 +737,7 @@
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-10-01T17:43:20.365547+02:00",
       "last_seen_in_search_at": "2026-10-02T13:24:05.072199+02:00",
-      "last_active_check_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
       "last_gallery_refresh_at": "2026-10-01T17:43:20.365547+02:00"
     },
     {
@@ -809,7 +809,7 @@
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-10-15T20:22:55.146304+02:00",
       "last_seen_in_search_at": "2026-10-31T15:50:54.933238+01:00",
-      "last_active_check_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
       "last_gallery_refresh_at": "2026-10-15T20:22:55.146304+02:00"
     },
     {
@@ -902,7 +902,7 @@
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-09-22T22:16:34.116018+02:00",
       "last_seen_in_search_at": "2026-10-21T02:05:21.935634+02:00",
-      "last_active_check_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
       "last_gallery_refresh_at": "2026-09-22T22:16:34.116018+02:00"
     },
     {
@@ -974,7 +974,7 @@
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-09-14T12:33:58.719393+02:00",
       "last_seen_in_search_at": "2026-09-22T14:51:16.227022+02:00",
-      "last_active_check_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
       "last_gallery_refresh_at": "2026-09-14T12:33:58.719393+02:00"
     },
     {
@@ -1398,6 +1398,78 @@
       "last_seen_in_search_at": "2026-12-03T12:59:02.600471+01:00",
       "last_active_check_at": "2026-12-06T03:43:42.774890+01:00",
       "last_gallery_refresh_at": "2026-12-02T10:30:24.139722+01:00"
+    },
+    {
+      "id": "halo_oglasi:5425648146600",
+      "source": "halo_oglasi",
+      "source_id": "5425648146600",
+      "title": "31m2 polunamešten ,novogradnja",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/31m2-polunamesten-novogradnja/5425648146600",
+      "images": [
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/31m2-polunamesten-novogradnja-5425648146600-71818042305.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/not-edit.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/edit-yes.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/exit-draw.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/no-image.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/dugme-saznaj-vise.png",
+        "https://img.halooglasi.com/slike/promo/HO-strajk-3.jpg",
+        "https://img.halooglasi.com/slike/oglasi/Thumbs/261216/l/31m2-polunamesten-novogradnja-5425648146600-71818042305.jpg",
+        "https://img.halooglasi.com/slike/kategorije/nekretnine-share-image-2.png",
+        "https://img.halooglasi.com",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/250415/m/izdaje-se-namesten-stan-centar-zemuna-5425645451199-71811407102.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/zemun---kej-70060-5425648134535-71818017886.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261213/m/stan-na-altini-lux-5425648130748-71818010001.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/240125/m/izdajem-namesten-stan-u-zgradi-30m2-sa-racuni-5425644096038-71806940067.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/260909/m/izdajem-stan-u-batajnici-za-samca-5425647652012-71816960654.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/stan-na-izdavanje-5425648134861-71818021969.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261204/m/novi-beograd---stari-merkator-66179-5425648077284-71817926079.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261113/m/vracar-hadzi-melentijeva-90m2-id2619-5425647975968-71817669744.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261123/m/novorenovirani-4-0-stan87-mpedje-milosavljevi-5425648030061-71817799750.jpg"
+      ],
+      "image_url": "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/31m2-polunamesten-novogradnja-5425648146600-71818042305.jpg",
+      "expected_image_count": null,
+      "price_eur": 400,
+      "address": "Cara Dušana",
+      "neighborhood": "Cara Dušana",
+      "formatted_address": "Cara Dušana",
+      "approximate_location": true,
+      "lat": 44.8509907,
+      "lon": 20.3977097,
+      "area_m2": null,
+      "rooms": null,
+      "furnished": true,
+      "heating": null,
+      "average_minutes": 17.1,
+      "destination_averages": [
+        12.4,
+        21.8
+      ],
+      "worst_sample_minutes": 23.1,
+      "sample_times": [
+        "07:30",
+        "09:00",
+        "14:00",
+        "17:00"
+      ],
+      "route_samples": {
+        "0": [
+          10.8,
+          11.6,
+          12.6,
+          14.6
+        ],
+        "1": [
+          21.1,
+          21.1,
+          22.0,
+          23.1
+        ]
+      },
+      "routing_method": "Belgrade GTFS + approximate walking",
+      "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
     },
     {
       "id": "4zida:6b168b7735040a6f7401fd01",
@@ -4097,6 +4169,77 @@
       "last_gallery_refresh_at": "2026-12-09T06:32:52.312767+01:00"
     },
     {
+      "id": "halo_oglasi:5425648139079",
+      "source": "halo_oglasi",
+      "source_id": "5425648139079",
+      "title": "Skadarlija, useljiva garsonjera u centru",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/skadarlija-useljiva-garsonjera-u-centru/5425648139079?kid=1",
+      "images": [
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261215/m/skadarlija-useljiva-garsonjera-u-centru-5425648139079-71818030859.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/not-edit.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/edit-yes.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/exit-draw.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/no-image.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/dugme-saznaj-vise.png",
+        "https://img.halooglasi.com/slike/promo/HO-strajk-3.jpg",
+        "https://img.halooglasi.com/slike/oglasi/Thumbs/261215/l/skadarlija-useljiva-garsonjera-u-centru-5425648139079-71818030859.jpg",
+        "https://img.halooglasi.com/slike/kategorije/nekretnine-share-image-2.png",
+        "https://img.halooglasi.com",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/izdajem-garsonjeru-na-dorcolu-5425648134691-71818016361.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/250902/m/takovska-31-m2-5425645987503-71812811543.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261204/m/novi-beograd---stari-merkator-66179-5425648077284-71817926079.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261113/m/vracar-hadzi-melentijeva-90m2-id2619-5425647975968-71817669744.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261123/m/novorenovirani-4-0-stan87-mpedje-milosavljevi-5425648030061-71817799750.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261209/m/63m-2-0-dorcol-kod-25-maja-jn000581-5425648112676-71817974927.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/siri-centar---vozdovac-70097-5425648147041-71818044200.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/prijatna-pet-friendly-garsonjera-na-dorcolu-5425648146616-71818043951.jpg"
+      ],
+      "image_url": "https://img.halooglasi.com//slike/oglasi/Thumbs/261215/m/skadarlija-useljiva-garsonjera-u-centru-5425648139079-71818030859.jpg",
+      "expected_image_count": null,
+      "price_eur": 350,
+      "address": "Bulevar Despota Stefana",
+      "neighborhood": "Skadarlija",
+      "formatted_address": "Bulevar Despota Stefana",
+      "approximate_location": true,
+      "lat": 44.8167146,
+      "lon": 20.467104,
+      "area_m2": null,
+      "rooms": null,
+      "furnished": true,
+      "heating": null,
+      "average_minutes": 20.8,
+      "destination_averages": [
+        30.4,
+        11.2
+      ],
+      "worst_sample_minutes": 32.6,
+      "sample_times": [
+        "07:30",
+        "09:00",
+        "14:00",
+        "17:00"
+      ],
+      "route_samples": {
+        "0": [
+          28.8,
+          29.6,
+          32.6,
+          30.6
+        ],
+        "1": [
+          11.9,
+          11.9,
+          9.3,
+          11.9
+        ]
+      },
+      "routing_method": "Belgrade GTFS + approximate walking",
+      "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
+    },
+    {
       "id": "halo_oglasi:5425642966396",
       "source": "halo_oglasi",
       "source_id": "5425642966396",
@@ -6421,7 +6564,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-08T21:56:29.629013+01:00",
-      "last_seen_in_search_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
       "last_active_check_at": "2026-12-08T21:56:29.629013+01:00",
       "last_gallery_refresh_at": "2026-12-08T21:56:29.629013+01:00"
     },
@@ -8949,7 +9092,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-08T00:45:23.697320+01:00",
-      "last_seen_in_search_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
       "last_active_check_at": "2026-12-08T00:45:23.697320+01:00",
       "last_gallery_refresh_at": "2026-12-08T00:45:23.697320+01:00"
     },
@@ -13583,6 +13726,78 @@
       "last_seen_in_search_at": "2026-11-08T15:28:36.053895+01:00",
       "last_active_check_at": "2026-11-03T18:16:58.197847+01:00",
       "last_gallery_refresh_at": "2026-11-03T18:16:58.197847+01:00"
+    },
+    {
+      "id": "halo_oglasi:5425644848262",
+      "source": "halo_oglasi",
+      "source_id": "5425644848262",
+      "title": "Palilula, garsonjera",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/palilula-garsonjera/5425644848262?kid=1",
+      "images": [
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/241003/m/palilula-garsonjera-5425644848262-71809600716.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/not-edit.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/edit-yes.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/exit-draw.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/no-image.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/dugme-saznaj-vise.png",
+        "https://img.halooglasi.com/slike/promo/HO-strajk-3.jpg",
+        "https://img.halooglasi.com/slike/oglasi/Thumbs/241003/l/palilula-garsonjera-5425644848262-71809600716.jpg",
+        "https://img.halooglasi.com/slike/kategorije/nekretnine-share-image-2.png",
+        "https://img.halooglasi.com",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261209/m/prelepa-nova-garsonjera---ovca-5425648111731-71817977374.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261208/m/5-stanica-od-vuka-garsonjera-za-1-studentkinj-5425642642888-71817964293.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261202/m/borca-nov-lep-namesten-stan-stan-aut-95-96-85-5425648075541-71817898144.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/200810/m/izdavanje-visnjica-namesten-dvosoban-50kvm-15-5425635819500-71792339307.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/231227/m/krnjaca-grge-andrijanovica-5425644020847-71806714611.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/140509/m/izdajem-nov-namesten-stan-u-krnjaci-3035583-3958319.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261202/m/izdajem-kompletno-renoviran-1-5-stan-borca-5425648075314-71817894915.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261202/m/izdajem-garsonjeru-i-jos-jednu-sobu-5425648075476-71817892846.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261215/m/izdajem-namesten-jednosoban-stan-blizu-okretn-5425648139727-71818026650.jpg"
+      ],
+      "image_url": "https://img.halooglasi.com//slike/oglasi/Thumbs/241003/m/palilula-garsonjera-5425644848262-71809600716.jpg",
+      "expected_image_count": null,
+      "price_eur": 300,
+      "address": "Generala Aračića",
+      "neighborhood": "Karaburma",
+      "formatted_address": "Generala Aračića",
+      "approximate_location": true,
+      "lat": 44.8146609,
+      "lon": 20.4973372,
+      "area_m2": null,
+      "rooms": null,
+      "furnished": null,
+      "heating": null,
+      "average_minutes": 26.9,
+      "destination_averages": [
+        33.9,
+        19.9
+      ],
+      "worst_sample_minutes": 37.6,
+      "sample_times": [
+        "07:30",
+        "09:00",
+        "14:00",
+        "17:00"
+      ],
+      "route_samples": {
+        "0": [
+          37.6,
+          34.6,
+          32.6,
+          30.6
+        ],
+        "1": [
+          21.9,
+          19.2,
+          19.2,
+          19.2
+        ]
+      },
+      "routing_method": "Belgrade GTFS + approximate walking",
+      "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
     },
     {
       "id": "4zida:6ad0c80a569ff82ed701865a",
@@ -21038,7 +21253,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-10-15T11:21:12.149959+02:00",
-      "last_seen_in_search_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
       "last_active_check_at": "2026-10-15T11:21:12.149959+02:00",
       "last_gallery_refresh_at": "2026-10-15T11:21:12.149959+02:00"
     },
@@ -22326,7 +22541,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-03T12:59:02.600471+01:00",
-      "last_seen_in_search_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
       "last_active_check_at": "2026-12-03T12:59:02.600471+01:00",
       "last_gallery_refresh_at": "2026-12-03T12:59:02.600471+01:00"
     },
@@ -23744,6 +23959,76 @@
       "last_gallery_refresh_at": "2026-10-22T00:16:15.257479+02:00"
     },
     {
+      "id": "halo_oglasi:5425644962697",
+      "source": "halo_oglasi",
+      "source_id": "5425644962697",
+      "title": "Izdaje se stan u Zemunu",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/izdaje-se-stan-u-zemunu/5425644962697?kid=3",
+      "images": [
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/no-image.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/not-edit.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/edit-yes.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/exit-draw.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/dugme-saznaj-vise.png",
+        "https://img.halooglasi.com/slike/promo/HO-strajk-3.jpg",
+        "https://img.halooglasi.com/slike/kategorije/nekretnine-share-image-2.png",
+        "https://img.halooglasi.com",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261207/m/izdajem-stan-u-kuci-u-batajnici-od-15-12-2026-5425643907409-71817946458.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/stari-grad-novi-dorcol---lux-garsonjera-garaz-5425648146637-71818044969.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261204/m/novi-beograd---stari-merkator-66179-5425648077284-71817926079.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261113/m/vracar-hadzi-melentijeva-90m2-id2619-5425647975968-71817669744.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261123/m/novorenovirani-4-0-stan87-mpedje-milosavljevi-5425648030061-71817799750.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261209/m/63m-2-0-dorcol-kod-25-maja-jn000581-5425648112676-71817974927.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/siri-centar---vozdovac-70097-5425648147041-71818044200.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/prijatna-pet-friendly-garsonjera-na-dorcolu-5425648146616-71818043951.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/kod-air-port-city-lux-terasa-15-m2-pet-frien-5425648147492-71818043288.jpg"
+      ],
+      "image_url": "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/no-image.jpg",
+      "expected_image_count": null,
+      "price_eur": 200,
+      "address": "Vojni put 2.",
+      "neighborhood": "Vojni put",
+      "formatted_address": "Vojni put 2.",
+      "approximate_location": true,
+      "lat": 44.8432447,
+      "lon": 20.3731212,
+      "area_m2": null,
+      "rooms": null,
+      "furnished": null,
+      "heating": null,
+      "average_minutes": 31.9,
+      "destination_averages": [
+        21.0,
+        42.8
+      ],
+      "worst_sample_minutes": 46.0,
+      "sample_times": [
+        "07:30",
+        "09:00",
+        "14:00",
+        "17:00"
+      ],
+      "route_samples": {
+        "0": [
+          18.9,
+          21.5,
+          21.8,
+          21.8
+        ],
+        "1": [
+          38.0,
+          43.0,
+          44.0,
+          46.0
+        ]
+      },
+      "routing_method": "Belgrade GTFS + approximate walking",
+      "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
+    },
+    {
       "id": "halo_oglasi:5425647648212",
       "source": "halo_oglasi",
       "source_id": "5425647648212",
@@ -24347,7 +24632,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-09-17T02:24:08.572951+02:00",
-      "last_seen_in_search_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
       "last_active_check_at": "2026-09-17T02:24:08.572951+02:00",
       "last_gallery_refresh_at": "2026-09-17T02:24:08.572951+02:00"
     },
@@ -26258,6 +26543,78 @@
       "last_seen_in_search_at": "2026-09-25T14:20:38.019421+02:00",
       "last_active_check_at": "2026-09-22T19:21:58.496644+02:00",
       "last_gallery_refresh_at": "2026-09-22T19:21:58.496644+02:00"
+    },
+    {
+      "id": "halo_oglasi:5425648121423",
+      "source": "halo_oglasi",
+      "source_id": "5425648121423",
+      "title": "Krnjača, jednoiposoban stan",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/krnjaca-jednoiposoban-stan/5425648121423?kid=3",
+      "images": [
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261211/m/krnjaca-jednoiposoban-stan-5425648121423-71817996081.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/not-edit.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/edit-yes.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/exit-draw.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/no-image.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/dugme-saznaj-vise.png",
+        "https://img.halooglasi.com/slike/promo/HO-strajk-3.jpg",
+        "https://img.halooglasi.com/slike/oglasi/Thumbs/261211/l/krnjaca-jednoiposoban-stan-5425648121423-71817996081.jpg",
+        "https://img.halooglasi.com/slike/kategorije/nekretnine-share-image-2.png",
+        "https://img.halooglasi.com",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/250801/m/izdajem-jednoiposoban-stan-5425645850378-71812483249.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/231227/m/krnjaca-grge-andrijanovica-5425644020847-71806714611.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261207/m/izdajem-luksuzan-stan-5425648102199-71817953433.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261202/m/izdajem-kompletno-renoviran-1-5-stan-borca-5425648075314-71817894915.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/260618/m/2-0-pr2-namesten-50-m2t10d30m2-5425647297587-71816122580.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/260726/m/kod-vuka-40m2-400e-sa-troskovima-5425635630580-71816504568.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/200810/m/izdavanje-visnjica-namesten-dvosoban-50kvm-15-5425635819500-71792339307.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/260113/m/izdajem-nov-namesten-jednosoban-stan-u-visnji-5425646623501-71814339416.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/140509/m/izdajem-nov-namesten-stan-u-krnjaci-3035583-3958319.jpg"
+      ],
+      "image_url": "https://img.halooglasi.com//slike/oglasi/Thumbs/261211/m/krnjaca-jednoiposoban-stan-5425648121423-71817996081.jpg",
+      "expected_image_count": null,
+      "price_eur": 400,
+      "address": "Partizanski blok ulica 2.",
+      "neighborhood": "Krnjača",
+      "formatted_address": "Partizanski blok ulica 2.",
+      "approximate_location": true,
+      "lat": 44.8465411,
+      "lon": 20.4869413,
+      "area_m2": null,
+      "rooms": null,
+      "furnished": null,
+      "heating": null,
+      "average_minutes": 32.4,
+      "destination_averages": [
+        37.4,
+        27.3
+      ],
+      "worst_sample_minutes": 38.9,
+      "sample_times": [
+        "07:30",
+        "09:00",
+        "14:00",
+        "17:00"
+      ],
+      "route_samples": {
+        "0": [
+          38.9,
+          36.9,
+          34.9,
+          38.9
+        ],
+        "1": [
+          27.4,
+          28.4,
+          27.1,
+          26.4
+        ]
+      },
+      "routing_method": "Belgrade GTFS + approximate walking",
+      "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
     },
     {
       "id": "halo_oglasi:5425644887375",
@@ -33642,7 +33999,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-10-26T12:29:17.634387+01:00",
-      "last_seen_in_search_at": "2026-10-28T08:31:31.664801+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
       "last_active_check_at": "2026-10-26T12:29:17.634387+01:00",
       "last_gallery_refresh_at": "2026-10-26T12:29:17.634387+01:00"
     },
@@ -34135,6 +34492,78 @@
       "last_gallery_refresh_at": "2026-09-15T19:07:22.088956+02:00"
     },
     {
+      "id": "halo_oglasi:5425648142159",
+      "source": "halo_oglasi",
+      "source_id": "5425648142159",
+      "title": "Bulbuder, Dimitrija Tucovića, 1.0, 40m2 ID#3731",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bulbuder-dimitrija-tucovica-1-0-40m2-id3731/5425648142159?kid=1",
+      "images": [
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261215/m/bulbuder-dimitrija-tucovica-1-0-40m2-id3731-5425648142159-71818032324.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/not-edit.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/edit-yes.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/exit-draw.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/no-image.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/dugme-saznaj-vise.png",
+        "https://img.halooglasi.com/slike/promo/HO-strajk-3.jpg",
+        "https://img.halooglasi.com/slike/oglasi/Thumbs/261215/l/bulbuder-dimitrija-tucovica-1-0-40m2-id3731-5425648142159-71818032324.jpg",
+        "https://img.halooglasi.com/slike/kategorije/nekretnine-share-image-2.png",
+        "https://img.halooglasi.com",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/241019/m/m-bulevar-1-5---32m2-namesten-sa-parkingom-5425644892284-71809744198.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/mirijevo-1-5-novogradnja-useljiv-id7028-5425648144295-71818038677.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261123/m/mali-mokri-lug-izdajem-stan-okretnica-31-i-17-5425648030536-71817798151.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/250418/m/moderna-i-svetla-garsonjera-u-centru-beograda-5425645288000-71811432589.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/250708/m/kompletno-namesten-jednosoban-stan-kod-djerma-5425645744095-71812227063.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/240630/m/izdavanje-namestenog-stana-u-mirijevu-5425644589867-71808706400.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/260612/m/gradska-bolnica-25m2-vpr-eg-5425647272892-71816066890.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261201/m/centar---zvezdara-69951-5425648073485-71817890602.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261126/m/open-space-poslovni-prostor-kod-djerma-5425648045307-71817831962.jpg"
+      ],
+      "image_url": "https://img.halooglasi.com//slike/oglasi/Thumbs/261215/m/bulbuder-dimitrija-tucovica-1-0-40m2-id3731-5425648142159-71818032324.jpg",
+      "expected_image_count": null,
+      "price_eur": 350,
+      "address": "Dimitrija Tucovića",
+      "neighborhood": "Bulbulder",
+      "formatted_address": "Dimitrija Tucovića",
+      "approximate_location": true,
+      "lat": 44.8005891,
+      "lon": 20.4964153,
+      "area_m2": null,
+      "rooms": null,
+      "furnished": true,
+      "heating": null,
+      "average_minutes": 34.6,
+      "destination_averages": [
+        43.1,
+        26.0
+      ],
+      "worst_sample_minutes": 48.6,
+      "sample_times": [
+        "07:30",
+        "09:00",
+        "14:00",
+        "17:00"
+      ],
+      "route_samples": {
+        "0": [
+          48.6,
+          39.6,
+          43.6,
+          40.6
+        ],
+        "1": [
+          29.2,
+          21.4,
+          29.4,
+          24.2
+        ]
+      },
+      "routing_method": "Belgrade GTFS + approximate walking",
+      "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
+    },
+    {
       "id": "halo_oglasi:5425648110368",
       "source": "halo_oglasi",
       "source_id": "5425648110368",
@@ -34202,7 +34631,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-09T20:20:45.998171+01:00",
-      "last_seen_in_search_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
       "last_active_check_at": "2026-12-09T20:20:45.998171+01:00",
       "last_gallery_refresh_at": "2026-12-09T20:20:45.998171+01:00"
     },
@@ -34538,7 +34967,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-11-22T22:58:34.300382+01:00",
-      "last_seen_in_search_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
       "last_active_check_at": "2026-11-22T22:58:34.300382+01:00",
       "last_gallery_refresh_at": "2026-11-22T22:58:34.300382+01:00"
     },
@@ -35304,7 +35733,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-03T12:59:02.600471+01:00",
-      "last_seen_in_search_at": "2026-12-03T12:59:02.600471+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
       "last_active_check_at": "2026-12-03T12:59:02.600471+01:00",
       "last_gallery_refresh_at": "2026-12-03T12:59:02.600471+01:00"
     },
@@ -36445,7 +36874,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-03T12:59:02.600471+01:00",
-      "last_seen_in_search_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
       "last_active_check_at": "2026-12-03T12:59:02.600471+01:00",
       "last_gallery_refresh_at": "2026-12-03T12:59:02.600471+01:00"
     },
@@ -37000,6 +37429,81 @@
       "last_seen_in_search_at": "2026-11-11T11:43:15.189516+01:00",
       "last_active_check_at": "2026-11-10T11:29:51.530148+01:00",
       "last_gallery_refresh_at": "2026-11-10T11:29:51.530148+01:00"
+    },
+    {
+      "id": "4zida:6b2257ab58cb7104ac0565c7",
+      "source": "4zida",
+      "source_id": "6b2257ab58cb7104ac0565c7",
+      "title": "Dvosoban stan za izdavanje, Marijane Gregoran 35, 390€, 34m²",
+      "url": "https://www.4zida.rs/izdavanje-stanova/karaburma-palilula-opstina-beograd/dvosoban-stan/6b2257ab58cb7104ac0565c7",
+      "images": [
+        "https://resizer2.4zida.rs/herWlgogbLBsC97UJZUnOmQAW6XgEoiBYetyVNqIP3E/rs:fit:1920:1080:0/bG9jYWw6Ly8vNmIyMjU3YWI1OGNiNzEwNGFjMDU2NWM3LzI5MTgxNGMxOWNfd20.jpeg",
+        "https://resizer2.4zida.rs/YGWahwg-0_lWHux-pbcOvnMKWT0YHbGSlkdLc2flZ6c/rs:fit:1920:1080:0/bG9jYWw6Ly8vNmIyMjU3YWI1OGNiNzEwNGFjMDU2NWM3LzQ5NTc3NDQyYWNfd20.jpeg",
+        "https://resizer2.4zida.rs/4S5k__C3Gxo2UWCkCGhfy8kW93b78TPeCa06ifZtXFY/rs:fit:1920:1080:0/bG9jYWw6Ly8vNmIyMjU3YWI1OGNiNzEwNGFjMDU2NWM3LzM0NWNkOGI4OTFfd20.jpeg",
+        "https://resizer2.4zida.rs/5-ayk3LFG_EWoa2Pgezcm66OgVpmHMN-jnTVeYWZWRY/rs:fit:1920:1080:0/bG9jYWw6Ly8vNmIyMjU3YWI1OGNiNzEwNGFjMDU2NWM3L2FkNGFlMjNmYWVfd20.jpeg",
+        "https://resizer2.4zida.rs/Mw52xjzxQQYAYuSu_wL3MLhoiP6XN2LjG4-ZOXCb0lY/rs:fit:1920:1080:0/bG9jYWw6Ly8vNmIyMjU3YWI1OGNiNzEwNGFjMDU2NWM3L2YyOTUwNDcwNGZfd20.jpeg",
+        "https://resizer2.4zida.rs/5HFP9RtuKuV9n7ag5F8NbSZqwTRid69o5hctyNT57f8/rs:fit:1920:1080:0/bG9jYWw6Ly8vNmIyMjU3YWI1OGNiNzEwNGFjMDU2NWM3L2U4YmZjMWJlNWVfd20.jpeg",
+        "https://resizer2.4zida.rs/Z7OeHUgQBFO-38wWi9o4tI-cuvaJ4Mk26m3utKW823A/rs:fit:1920:1080:0/bG9jYWw6Ly8vNmIyMjU3YWI1OGNiNzEwNGFjMDU2NWM3LzQwNjVmZTA3NjFfd20.jpeg",
+        "https://resizer2.4zida.rs/NxdZxM56PAlcNpBXPJcUE2aoBO4j_ViNCQdBxEQd-5I/rs:fit:1920:1080:0/bG9jYWw6Ly8vNmIyMjU3YWI1OGNiNzEwNGFjMDU2NWM3L2Q1ODY1ODFkNWRfd20.jpeg",
+        "https://resizer2.4zida.rs/kqx3nYiko2h5Moq_zLoT-DZ6Hd0XUWYs7T3q1l-1aJY/rs:fit:1920:1080:0/bG9jYWw6Ly8vNmIyMjU3YWI1OGNiNzEwNGFjMDU2NWM3LzAxMWU4YmVjYzVfd20.jpeg",
+        "https://resizer2.4zida.rs/awslF6vFgC2SDVm745RITFq3MaYtU6QF11EdINIB9j4/rs:fit:1920:1080:0/bG9jYWw6Ly8vNmIyMjU3YWI1OGNiNzEwNGFjMDU2NWM3L2QzODlmZWViYjBfd20.jpeg",
+        "https://resizer2.4zida.rs/bC1spUpR7T2FQHPkZT_R1u9NbX_6_fz6-VyXLA6Lgqk/rs:fit:1920:1080:0/bG9jYWw6Ly8vNmIyMjU3YWI1OGNiNzEwNGFjMDU2NWM3L2E3OGVjZDdjZTVfd20.jpeg",
+        "https://resizer2.4zida.rs/q-2EBY1gVCmjA7wrRNt4PR4OG3DuMA2Cd-o3paDs_n0/rs:fit:1920:1080:0/bG9jYWw6Ly8vNmIyMjU3YWI1OGNiNzEwNGFjMDU2NWM3L2FiNjY1MjJkOTdfd20.jpeg",
+        "https://resizer2.4zida.rs/q4oIVwBWD1d1E963POXOlNiFuHoVFP2DqqHn21-3L4U/rs:fit:1920:1080:0/bG9jYWw6Ly8vNmIyMjU3YWI1OGNiNzEwNGFjMDU2NWM3L2E2OGMyYTE4MjFfd20.jpeg",
+        "https://resizer2.4zida.rs/inEjElF6aj8HPOt4h6xaS02iKER7WUAqLcXnOVLEKrU/rs:fit:1920:1080:0/bG9jYWw6Ly8vNmIyMjU3YWI1OGNiNzEwNGFjMDU2NWM3LzMxZDQxNDk3Y2Rfd20.jpeg",
+        "https://resizer2.4zida.rs/RWnDDQ4j_3H1__xw7Kma2QEEBehv7myCkTF16zOy4pM/rs:fit:1920:1080:0/bG9jYWw6Ly8vNmIyMjU3YWI1OGNiNzEwNGFjMDU2NWM3L2YwYWU2MWY3NThfd20.jpeg",
+        "https://resizer2.4zida.rs/Hz4LyQbrcm-95GUp67xSNBN4kr46zeEkrDkfu-LKhug/rs:fit:1920:1080:0/bG9jYWw6Ly8vNmIyMjU3YWI1OGNiNzEwNGFjMDU2NWM3LzkxNGI4ZGQ3MDNfd20.jpeg",
+        "https://resizer2.4zida.rs/R55VSGXEa9aq0nm3w-qdYmsXMm-NBPQcrWBfJOtP9bE/rs:fit:1920:1080:0/bG9jYWw6Ly8vNmIyMjU3YWI1OGNiNzEwNGFjMDU2NWM3L2JjODM0NWNhNDJfd20.jpeg",
+        "https://resizer2.4zida.rs/4-0OYOA9ZAWAEiawjf0Mng7R66TfWs_JSUPLwIY0mrw/rs:fit:1920:1080:0/bG9jYWw6Ly8vNmIyMjU3YWI1OGNiNzEwNGFjMDU2NWM3L2E2ZDI2MzgxNDhfd20.jpeg",
+        "https://resizer2.4zida.rs/lEnoFSSyBu1KQOxIiFRM_-p1ZyY2fW3OJSfb3rzP1Qo/rs:fit:1920:1080:0/bG9jYWw6Ly8vNmIyMjU3YWI1OGNiNzEwNGFjMDU2NWM3L2E0ODZiMmIwY2Jfd20.jpeg",
+        "https://resizer2.4zida.rs/4wCoNLxHjjbTW-CiQV1zU87op_a_ejcz9dzTHHXureg/rs:fit:1920:1080:0/bG9jYWw6Ly8vNmIyMjU3YWI1OGNiNzEwNGFjMDU2NWM3LzgwMzA3YmNjMGNfd20.jpeg",
+        "https://resizer2.4zida.rs/9W-kr-LmMrZRdkAFkMoI9VW8flU1PFeLm0bPTQFbXgI/rs:fit:1920:1080:0/bG9jYWw6Ly8vNmIyMjU3YWI1OGNiNzEwNGFjMDU2NWM3LzliZjFkMzJlZTBfd20.jpeg",
+        "https://resizer2.4zida.rs/rj7krq0SpoZsQc0wxZSrR6MukIm_pRhZJb0n9ysVaXU/rs:fit:1920:1080:0/bG9jYWw6Ly8vNmIyMjU3YWI1OGNiNzEwNGFjMDU2NWM3L2IxZGM1NTNhMzNfd20.jpeg"
+      ],
+      "image_url": "https://resizer2.4zida.rs/herWlgogbLBsC97UJZUnOmQAW6XgEoiBYetyVNqIP3E/rs:fit:1920:1080:0/bG9jYWw6Ly8vNmIyMjU3YWI1OGNiNzEwNGFjMDU2NWM3LzI5MTgxNGMxOWNfd20.jpeg",
+      "expected_image_count": null,
+      "price_eur": 390,
+      "address": "Marijane Gregoran 35",
+      "neighborhood": "Karaburma",
+      "formatted_address": "Marijane Gregoran 35",
+      "approximate_location": true,
+      "lat": 44.813235788987,
+      "lon": 20.510720310205,
+      "area_m2": 34.0,
+      "rooms": "Jednosoban",
+      "furnished": null,
+      "heating": "Norveški radijatori",
+      "average_minutes": 35.2,
+      "destination_averages": [
+        43.1,
+        27.4
+      ],
+      "worst_sample_minutes": 48.6,
+      "sample_times": [
+        "07:30",
+        "09:00",
+        "14:00",
+        "17:00"
+      ],
+      "route_samples": {
+        "0": [
+          48.6,
+          39.6,
+          43.6,
+          40.6
+        ],
+        "1": [
+          27.4,
+          26.4,
+          29.4,
+          26.4
+        ]
+      },
+      "routing_method": "Belgrade GTFS + approximate walking",
+      "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
     },
     {
       "id": "halo_oglasi:5425647788640",
@@ -38823,6 +39327,78 @@
       "last_gallery_refresh_at": "2026-11-22T17:24:45.728836+01:00"
     },
     {
+      "id": "halo_oglasi:5425648137406",
+      "source": "halo_oglasi",
+      "source_id": "5425648137406",
+      "title": "Zemun Polje, garsonjera",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/zemun-polje-garsonjera/5425648137406",
+      "images": [
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/zemun-polje-garsonjera-5425648137406-71818024167.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/not-edit.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/edit-yes.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/exit-draw.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/no-image.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/dugme-saznaj-vise.png",
+        "https://img.halooglasi.com/slike/promo/HO-strajk-3.jpg",
+        "https://img.halooglasi.com/slike/oglasi/Thumbs/261214/l/zemun-polje-garsonjera-5425648137406-71818024167.jpg",
+        "https://img.halooglasi.com/slike/kategorije/nekretnine-share-image-2.png",
+        "https://img.halooglasi.com",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/250404/m/garsonjera-novo-batajnica-5425645408273-71811289726.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/izdajem-stan-u-zemun-polju-5425648146484-71818040878.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/izdajemo-predivnu-garsonjeru-u-zemun-polju-5425648134847-71818020710.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/240808/m/novogradnja-odmah-useljiv-5425644564355-71809072510.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/260909/m/izdajem-stan-u-batajnici-za-samca-5425647652012-71816960654.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261211/m/izdajem-garsonjeru-5425648121840-71817990850.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/izadajem-lux-garsonjera-u-batajnici-5425645553874-71818016039.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/stari-grad-novi-dorcol---lux-garsonjera-garaz-5425648146637-71818044969.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261204/m/novi-beograd---stari-merkator-66179-5425648077284-71817926079.jpg"
+      ],
+      "image_url": "https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/zemun-polje-garsonjera-5425648137406-71818024167.jpg",
+      "expected_image_count": null,
+      "price_eur": 300,
+      "address": "Akrobate Aleksića",
+      "neighborhood": "Zemun polje",
+      "formatted_address": "Akrobate Aleksića",
+      "approximate_location": true,
+      "lat": 44.8731075,
+      "lon": 20.3295357,
+      "area_m2": null,
+      "rooms": null,
+      "furnished": null,
+      "heating": null,
+      "average_minutes": 35.7,
+      "destination_averages": [
+        26.1,
+        45.2
+      ],
+      "worst_sample_minutes": 54.0,
+      "sample_times": [
+        "07:30",
+        "09:00",
+        "14:00",
+        "17:00"
+      ],
+      "route_samples": {
+        "0": [
+          23.9,
+          22.9,
+          25.9,
+          31.9
+        ],
+        "1": [
+          40.0,
+          43.0,
+          44.0,
+          54.0
+        ]
+      },
+      "routing_method": "Belgrade GTFS + approximate walking",
+      "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
+    },
+    {
       "id": "halo_oglasi:5425647802853",
       "source": "halo_oglasi",
       "source_id": "5425647802853",
@@ -39530,7 +40106,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-11-23T23:43:57.253499+01:00",
-      "last_seen_in_search_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
       "last_active_check_at": "2026-11-23T23:43:57.253499+01:00",
       "last_gallery_refresh_at": "2026-11-23T23:43:57.253499+01:00"
     },
@@ -42138,6 +42714,150 @@
       "last_seen_in_search_at": "2026-11-08T20:02:07.153624+01:00",
       "last_active_check_at": "2026-11-02T00:00:06.562358+01:00",
       "last_gallery_refresh_at": "2026-11-02T00:00:06.562358+01:00"
+    },
+    {
+      "id": "halo_oglasi:5425648130748",
+      "source": "halo_oglasi",
+      "source_id": "5425648130748",
+      "title": "Stan na altini izdavanje",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/stan-na-altini-izdavanje/5425648130748?kid=4",
+      "images": [
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261213/m/stan-na-altini-lux-5425648130748-71818010001.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/not-edit.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/edit-yes.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/exit-draw.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/no-image.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/dugme-saznaj-vise.png",
+        "https://img.halooglasi.com/slike/promo/HO-strajk-3.jpg",
+        "https://img.halooglasi.com/slike/oglasi/Thumbs/261213/l/stan-na-altini-lux-5425648130748-71818010001.jpg",
+        "https://img.halooglasi.com/slike/kategorije/nekretnine-share-image-2.png",
+        "https://img.halooglasi.com",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/260909/m/izdajem-stan-u-batajnici-za-samca-5425647652012-71816960654.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/240125/m/izdajem-namesten-stan-u-zgradi-30m2-sa-racuni-5425644096038-71806940067.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/250415/m/izdaje-se-namesten-stan-centar-zemuna-5425645451199-71811407102.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/31m2-polunamesten-novogradnja-5425648146600-71818042305.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/stan-na-izdavanje-5425648134861-71818021969.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/stari-grad-novi-dorcol---lux-garsonjera-garaz-5425648146637-71818044969.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261204/m/novi-beograd---stari-merkator-66179-5425648077284-71817926079.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261113/m/vracar-hadzi-melentijeva-90m2-id2619-5425647975968-71817669744.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261123/m/novorenovirani-4-0-stan87-mpedje-milosavljevi-5425648030061-71817799750.jpg"
+      ],
+      "image_url": "https://img.halooglasi.com//slike/oglasi/Thumbs/261213/m/stan-na-altini-lux-5425648130748-71818010001.jpg",
+      "expected_image_count": null,
+      "price_eur": 380,
+      "address": "Justina popovica 52",
+      "neighborhood": "Altina",
+      "formatted_address": "Justina popovica 52",
+      "approximate_location": true,
+      "lat": 44.8574068,
+      "lon": 20.3466991,
+      "area_m2": null,
+      "rooms": null,
+      "furnished": null,
+      "heating": null,
+      "average_minutes": 36.9,
+      "destination_averages": [
+        28.9,
+        44.8
+      ],
+      "worst_sample_minutes": 54.0,
+      "sample_times": [
+        "07:30",
+        "09:00",
+        "14:00",
+        "17:00"
+      ],
+      "route_samples": {
+        "0": [
+          23.9,
+          31.1,
+          25.9,
+          34.9
+        ],
+        "1": [
+          38.0,
+          43.0,
+          44.0,
+          54.0
+        ]
+      },
+      "routing_method": "Belgrade GTFS + approximate walking",
+      "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
+    },
+    {
+      "id": "halo_oglasi:5425648146619",
+      "source": "halo_oglasi",
+      "source_id": "5425648146619",
+      "title": "Izdajem namešten stan na Altini",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/izdajem-namesten-stan-na-altini/5425648146619?kid=3",
+      "images": [
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/izdajem-namesten-stan-na-altini-5425648146619-71818043993.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/not-edit.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/edit-yes.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/exit-draw.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/no-image.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/dugme-saznaj-vise.png",
+        "https://img.halooglasi.com/slike/promo/HO-strajk-3.jpg",
+        "https://img.halooglasi.com/slike/oglasi/Thumbs/261216/l/izdajem-namesten-stan-na-altini-5425648146619-71818043993.jpg",
+        "https://img.halooglasi.com/slike/kategorije/nekretnine-share-image-2.png",
+        "https://img.halooglasi.com",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/240125/m/izdajem-namesten-stan-u-zgradi-30m2-sa-racuni-5425644096038-71806940067.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261213/m/stan-na-altini-lux-5425648130748-71818010001.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/260909/m/izdajem-stan-u-batajnici-za-samca-5425647652012-71816960654.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/250415/m/izdaje-se-namesten-stan-centar-zemuna-5425645451199-71811407102.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/31m2-polunamesten-novogradnja-5425648146600-71818042305.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/stan-na-izdavanje-5425648134861-71818021969.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261215/m/pionirska-save-kovacevic-5425648142960-71818035018.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/zemun-45m2-1-5-eg-polunamesten-id2017-5425648136519-71818020440.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261115/m/altina-namesten-3-0-stan-60-kvadrata-5425647990436-71817717633.jpg"
+      ],
+      "image_url": "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/izdajem-namesten-stan-na-altini-5425648146619-71818043993.jpg",
+      "expected_image_count": null,
+      "price_eur": 380,
+      "address": "Dobanovački put",
+      "neighborhood": "Altina",
+      "formatted_address": "Dobanovački put",
+      "approximate_location": true,
+      "lat": 44.8463048,
+      "lon": 20.3586851,
+      "area_m2": null,
+      "rooms": null,
+      "furnished": true,
+      "heating": null,
+      "average_minutes": 36.9,
+      "destination_averages": [
+        25.2,
+        48.5
+      ],
+      "worst_sample_minutes": 55.0,
+      "sample_times": [
+        "07:30",
+        "09:00",
+        "14:00",
+        "17:00"
+      ],
+      "route_samples": {
+        "0": [
+          26.5,
+          21.5,
+          30.3,
+          22.5
+        ],
+        "1": [
+          50.0,
+          43.0,
+          55.0,
+          46.0
+        ]
+      },
+      "routing_method": "Belgrade GTFS + approximate walking",
+      "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
     },
     {
       "id": "halo_oglasi:5425648007536",
@@ -48224,7 +48944,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-10-26T18:36:53.753664+01:00",
-      "last_seen_in_search_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
       "last_active_check_at": "2026-10-26T18:36:53.753664+01:00",
       "last_gallery_refresh_at": "2026-10-26T18:36:53.753664+01:00"
     },
@@ -56224,7 +56944,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-11-28T14:16:23.569888+01:00",
-      "last_seen_in_search_at": "2026-12-02T10:30:24.139722+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
       "last_active_check_at": "2026-11-28T14:16:23.569888+01:00",
       "last_gallery_refresh_at": "2026-11-28T14:16:23.569888+01:00"
     },
@@ -60722,7 +61442,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-08T21:56:29.629013+01:00",
-      "last_seen_in_search_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
       "last_active_check_at": "2026-12-08T21:56:29.629013+01:00",
       "last_gallery_refresh_at": "2026-12-08T21:56:29.629013+01:00"
     },
@@ -60783,6 +61503,78 @@
       "last_seen_in_search_at": "2026-09-21T22:40:11.747027+02:00",
       "last_active_check_at": "2026-09-21T12:38:46.133485+02:00",
       "last_gallery_refresh_at": "2026-09-21T12:38:46.133485+02:00"
+    },
+    {
+      "id": "halo_oglasi:5425648146484",
+      "source": "halo_oglasi",
+      "source_id": "5425648146484",
+      "title": "Izdajem stan u Zemun polju",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/izdajem-stan-u-zemun-polju/5425648146484?kid=3",
+      "images": [
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/izdajem-stan-u-zemun-polju-5425648146484-71818040878.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/not-edit.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/edit-yes.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/exit-draw.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/no-image.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/dugme-saznaj-vise.png",
+        "https://img.halooglasi.com/slike/promo/HO-strajk-3.jpg",
+        "https://img.halooglasi.com/slike/oglasi/Thumbs/261216/l/izdajem-stan-u-zemun-polju-5425648146484-71818040878.jpg",
+        "https://img.halooglasi.com/slike/kategorije/nekretnine-share-image-2.png",
+        "https://img.halooglasi.com",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/240808/m/novogradnja-odmah-useljiv-5425644564355-71809072510.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261211/m/izdajem-garsonjeru-5425648121840-71817990850.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/260909/m/izdajem-stan-u-batajnici-za-samca-5425647652012-71816960654.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/zemun-polje-garsonjera-5425648137406-71818024167.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/izdajemo-predivnu-garsonjeru-u-zemun-polju-5425648134847-71818020710.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/250404/m/garsonjera-novo-batajnica-5425645408273-71811289726.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/izadajem-lux-garsonjera-u-batajnici-5425645553874-71818016039.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/stari-grad-novi-dorcol---lux-garsonjera-garaz-5425648146637-71818044969.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261204/m/novi-beograd---stari-merkator-66179-5425648077284-71817926079.jpg"
+      ],
+      "image_url": "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/izdajem-stan-u-zemun-polju-5425648146484-71818040878.jpg",
+      "expected_image_count": null,
+      "price_eur": 300,
+      "address": "Raniluška",
+      "neighborhood": "Zemun polje",
+      "formatted_address": "Raniluška",
+      "approximate_location": true,
+      "lat": 44.8782546,
+      "lon": 20.3133065,
+      "area_m2": null,
+      "rooms": null,
+      "furnished": true,
+      "heating": null,
+      "average_minutes": 41.2,
+      "destination_averages": [
+        31.9,
+        50.5
+      ],
+      "worst_sample_minutes": 55.0,
+      "sample_times": [
+        "07:30",
+        "09:00",
+        "14:00",
+        "17:00"
+      ],
+      "route_samples": {
+        "0": [
+          31.9,
+          31.1,
+          32.9,
+          31.9
+        ],
+        "1": [
+          50.0,
+          43.0,
+          55.0,
+          54.0
+        ]
+      },
+      "routing_method": "Belgrade GTFS + approximate walking",
+      "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
     },
     {
       "id": "halo_oglasi:5425647027658",
@@ -62848,6 +63640,78 @@
       "last_seen_in_search_at": "2026-11-11T11:43:15.189516+01:00",
       "last_active_check_at": "2026-11-08T15:28:36.053895+01:00",
       "last_gallery_refresh_at": "2026-11-08T15:28:36.053895+01:00"
+    },
+    {
+      "id": "halo_oglasi:5425648134847",
+      "source": "halo_oglasi",
+      "source_id": "5425648134847",
+      "title": "Izdajemo predivnu garsonjeru u Zemun polju",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/izdajemo-predivnu-garsonjeru-u-zemun-polju/5425648134847?kid=3",
+      "images": [
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/izdajemo-predivnu-garsonjeru-u-zemun-polju-5425648134847-71818020710.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/not-edit.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/edit-yes.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/exit-draw.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/no-image.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/dugme-saznaj-vise.png",
+        "https://img.halooglasi.com/slike/promo/HO-strajk-3.jpg",
+        "https://img.halooglasi.com/slike/oglasi/Thumbs/261214/l/izdajemo-predivnu-garsonjeru-u-zemun-polju-5425648134847-71818020710.jpg",
+        "https://img.halooglasi.com/slike/kategorije/nekretnine-share-image-2.png",
+        "https://img.halooglasi.com",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/izdajem-stan-u-zemun-polju-5425648146484-71818040878.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/zemun-polje-garsonjera-5425648137406-71818024167.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/240808/m/novogradnja-odmah-useljiv-5425644564355-71809072510.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/260909/m/izdajem-stan-u-batajnici-za-samca-5425647652012-71816960654.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/250404/m/garsonjera-novo-batajnica-5425645408273-71811289726.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261211/m/izdajem-garsonjeru-5425648121840-71817990850.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/izadajem-lux-garsonjera-u-batajnici-5425645553874-71818016039.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/stari-grad-novi-dorcol---lux-garsonjera-garaz-5425648146637-71818044969.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261204/m/novi-beograd---stari-merkator-66179-5425648077284-71817926079.jpg"
+      ],
+      "image_url": "https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/izdajemo-predivnu-garsonjeru-u-zemun-polju-5425648134847-71818020710.jpg",
+      "expected_image_count": null,
+      "price_eur": 300,
+      "address": "Pavla Zarića",
+      "neighborhood": "Zemun polje",
+      "formatted_address": "Pavla Zarića",
+      "approximate_location": true,
+      "lat": 44.8722114,
+      "lon": 20.3225465,
+      "area_m2": null,
+      "rooms": null,
+      "furnished": null,
+      "heating": null,
+      "average_minutes": 41.6,
+      "destination_averages": [
+        32.7,
+        50.5
+      ],
+      "worst_sample_minutes": 55.0,
+      "sample_times": [
+        "07:30",
+        "09:00",
+        "14:00",
+        "17:00"
+      ],
+      "route_samples": {
+        "0": [
+          31.9,
+          31.1,
+          32.9,
+          34.9
+        ],
+        "1": [
+          50.0,
+          43.0,
+          55.0,
+          54.0
+        ]
+      },
+      "routing_method": "Belgrade GTFS + approximate walking",
+      "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
     },
     {
       "id": "halo_oglasi:5425647625089",
@@ -68482,6 +69346,78 @@
       "last_gallery_refresh_at": "2026-11-24T19:12:30.111453+01:00"
     },
     {
+      "id": "halo_oglasi:5425644564355",
+      "source": "halo_oglasi",
+      "source_id": "5425644564355",
+      "title": "novogradnja, odmah useljiv",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novogradnja-odmah-useljiv/5425644564355?kid=4",
+      "images": [
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/240808/m/novogradnja-odmah-useljiv-5425644564355-71809072510.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/not-edit.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/edit-yes.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/exit-draw.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/no-image.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/dugme-saznaj-vise.png",
+        "https://img.halooglasi.com/slike/promo/HO-strajk-3.jpg",
+        "https://img.halooglasi.com/slike/oglasi/Thumbs/240808/l/novogradnja-odmah-useljiv-5425644564355-71809072510.jpg",
+        "https://img.halooglasi.com/slike/kategorije/nekretnine-share-image-2.png",
+        "https://img.halooglasi.com",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261211/m/izdajem-garsonjeru-5425648121840-71817990850.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261204/m/novi-beograd---stari-merkator-66179-5425648077284-71817926079.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261113/m/vracar-hadzi-melentijeva-90m2-id2619-5425647975968-71817669744.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261123/m/novorenovirani-4-0-stan87-mpedje-milosavljevi-5425648030061-71817799750.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261209/m/63m-2-0-dorcol-kod-25-maja-jn000581-5425648112676-71817974927.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/siri-centar---vozdovac-70097-5425648147041-71818044200.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/prijatna-pet-friendly-garsonjera-na-dorcolu-5425648146616-71818043951.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/kod-air-port-city-lux-terasa-15-m2-pet-frien-5425648147492-71818043288.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/31m2-polunamesten-novogradnja-5425648146600-71818042305.jpg"
+      ],
+      "image_url": "https://img.halooglasi.com//slike/oglasi/Thumbs/240808/m/novogradnja-odmah-useljiv-5425644564355-71809072510.jpg",
+      "expected_image_count": null,
+      "price_eur": 250,
+      "address": "Jazačka",
+      "neighborhood": "Zemun polje",
+      "formatted_address": "Jazačka",
+      "approximate_location": true,
+      "lat": 44.8776757,
+      "lon": 20.313815,
+      "area_m2": null,
+      "rooms": null,
+      "furnished": null,
+      "heating": null,
+      "average_minutes": 42.6,
+      "destination_averages": [
+        34.2,
+        51.0
+      ],
+      "worst_sample_minutes": 57.0,
+      "sample_times": [
+        "07:30",
+        "09:00",
+        "14:00",
+        "17:00"
+      ],
+      "route_samples": {
+        "0": [
+          31.9,
+          31.1,
+          38.9,
+          34.9
+        ],
+        "1": [
+          50.0,
+          43.0,
+          57.0,
+          54.0
+        ]
+      },
+      "routing_method": "Belgrade GTFS + approximate walking",
+      "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
+    },
+    {
       "id": "4zida:6ab01a2f043fbc0b1b05d4b6",
       "source": "4zida",
       "source_id": "6ab01a2f043fbc0b1b05d4b6",
@@ -73558,7 +74494,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-10T09:23:07.064225+01:00",
-      "last_seen_in_search_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
       "last_active_check_at": "2026-12-10T09:23:07.064225+01:00",
       "last_gallery_refresh_at": "2026-12-10T09:23:07.064225+01:00"
     },
@@ -78209,6 +79145,78 @@
       "last_gallery_refresh_at": "2026-12-03T12:59:02.600471+01:00"
     },
     {
+      "id": "halo_oglasi:5425648137403",
+      "source": "halo_oglasi",
+      "source_id": "5425648137403",
+      "title": "Izdajem studio namesten stan sa parking mestom",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/izdajem-studio-namesten-stan-sa-parking-mesto/5425648137403",
+      "images": [
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/izdajem-studio-namesten-stan-sa-parking-mesto-5425648137403-71818022920.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/not-edit.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/edit-yes.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/exit-draw.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/no-image.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/dugme-saznaj-vise.png",
+        "https://img.halooglasi.com/slike/promo/HO-strajk-3.jpg",
+        "https://img.halooglasi.com/slike/oglasi/Thumbs/261214/l/izdajem-studio-namesten-stan-sa-parking-mesto-5425648137403-71818022920.jpg",
+        "https://img.halooglasi.com/slike/kategorije/nekretnine-share-image-2.png",
+        "https://img.halooglasi.com",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/241201/m/garsonjera-27m2-5425643151428-71810151104.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261127/m/garsonjera-mirjevo-32m-ul-16-oktobra-5425648045891-71817842540.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261204/m/siri-centar---mirjevo-69988-5425648087082-71817924861.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261211/m/izdajem-stan-na-duzi-rok-5425645717871-71817993883.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/260924/m/sjajna-ponuda-na-bulevaru-kralja-aleksandra-s-5425646942667-71817117944.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/240126/m/konjarnik-aviv-trc-stan-sa-pogledom-na-dunav-5425644097906-71806943198.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261204/m/novi-beograd---stari-merkator-66179-5425648077284-71817926079.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261113/m/vracar-hadzi-melentijeva-90m2-id2619-5425647975968-71817669744.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261123/m/novorenovirani-4-0-stan87-mpedje-milosavljevi-5425648030061-71817799750.jpg"
+      ],
+      "image_url": "https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/izdajem-studio-namesten-stan-sa-parking-mesto-5425648137403-71818022920.jpg",
+      "expected_image_count": null,
+      "price_eur": 400,
+      "address": "Jovanke Radaković",
+      "neighborhood": "Mirijevo",
+      "formatted_address": "Jovanke Radaković",
+      "approximate_location": true,
+      "lat": 44.7950006,
+      "lon": 20.5232756,
+      "area_m2": null,
+      "rooms": null,
+      "furnished": true,
+      "heating": null,
+      "average_minutes": 44.1,
+      "destination_averages": [
+        51.6,
+        36.5
+      ],
+      "worst_sample_minutes": 54.6,
+      "sample_times": [
+        "07:30",
+        "09:00",
+        "14:00",
+        "17:00"
+      ],
+      "route_samples": {
+        "0": [
+          48.6,
+          50.6,
+          54.6,
+          52.6
+        ],
+        "1": [
+          29.2,
+          39.2,
+          38.4,
+          39.2
+        ]
+      },
+      "routing_method": "Belgrade GTFS + approximate walking",
+      "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
+    },
+    {
       "id": "4zida:6aab928927a1c00fd000a853",
       "source": "4zida",
       "source_id": "6aab928927a1c00fd000a853",
@@ -81065,7 +82073,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-02T10:30:24.139722+01:00",
-      "last_seen_in_search_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
       "last_active_check_at": "2026-12-02T10:30:24.139722+01:00",
       "last_gallery_refresh_at": "2026-12-02T10:30:24.139722+01:00"
     },
@@ -83197,6 +84205,78 @@
       "last_seen_in_search_at": "2026-11-04T03:39:01.104151+01:00",
       "last_active_check_at": "2026-10-22T12:34:10.921281+02:00",
       "last_gallery_refresh_at": "2026-10-22T12:34:10.921281+02:00"
+    },
+    {
+      "id": "halo_oglasi:5425648144879",
+      "source": "halo_oglasi",
+      "source_id": "5425648144879",
+      "title": "Jednosoban stan u blizini Farmaceutskog fakulteta!",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/jednosoban-stan-u-blizini-farmaceutskog-fakul/5425648144879",
+      "images": [
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/jednosoban-stan-u-blizini-farmaceutskog-fakul-5425648144879-71818037172.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/not-edit.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/edit-yes.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/exit-draw.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/no-image.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/dugme-saznaj-vise.png",
+        "https://img.halooglasi.com/slike/promo/HO-strajk-3.jpg",
+        "https://img.halooglasi.com/slike/oglasi/Thumbs/261216/l/jednosoban-stan-u-blizini-farmaceutskog-fakul-5425648144879-71818037172.jpg",
+        "https://img.halooglasi.com/slike/kategorije/nekretnine-share-image-2.png",
+        "https://img.halooglasi.com",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/260626/m/izdajem-namestenu-garsonjeru-na-vozdovcu-5425647332415-71816214804.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/230620/m/garsonjere-i-sobe-za-studente-od-250eura-5425643285534-71804737248.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261215/m/izdajem-stan-na-banjici-5425648139812-71818033677.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/201129/m/garsonjera-dusanovac-5425636090375-71793604301.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261213/m/kompletno-namesten-dvosoban-stan-u-b-jerkovic-5425645445383-71818011522.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/vozdovac-sumice-dusanovac-veliki-studio-35m2-5425645408111-71817991121.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/stari-grad-novi-dorcol---lux-garsonjera-garaz-5425648146637-71818044969.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261204/m/novi-beograd---stari-merkator-66179-5425648077284-71817926079.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261113/m/vracar-hadzi-melentijeva-90m2-id2619-5425647975968-71817669744.jpg"
+      ],
+      "image_url": "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/jednosoban-stan-u-blizini-farmaceutskog-fakul-5425648144879-71818037172.jpg",
+      "expected_image_count": null,
+      "price_eur": 250,
+      "address": "Prava",
+      "neighborhood": "Kumodraž",
+      "formatted_address": "Prava",
+      "approximate_location": true,
+      "lat": 44.7451103,
+      "lon": 20.5008357,
+      "area_m2": null,
+      "rooms": null,
+      "furnished": null,
+      "heating": null,
+      "average_minutes": 44.9,
+      "destination_averages": [
+        55.6,
+        34.1
+      ],
+      "worst_sample_minutes": 59.6,
+      "sample_times": [
+        "07:30",
+        "09:00",
+        "14:00",
+        "17:00"
+      ],
+      "route_samples": {
+        "0": [
+          55.8,
+          59.6,
+          54.6,
+          52.6
+        ],
+        "1": [
+          36.4,
+          33.4,
+          33.4,
+          33.4
+        ]
+      },
+      "routing_method": "Belgrade GTFS + approximate walking",
+      "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
     },
     {
       "id": "halo_oglasi:5425647530603",
@@ -85808,6 +86888,78 @@
       "last_gallery_refresh_at": "2026-12-06T20:11:51.991774+01:00"
     },
     {
+      "id": "halo_oglasi:5425648139094",
+      "source": "halo_oglasi",
+      "source_id": "5425648139094",
+      "title": "Odlična garsonjera - Medaković ID#4441",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/odlicna-garsonjera---medakovic-id4441/5425648139094?kid=1",
+      "images": [
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261215/m/odlicna-garsonjera---medakovic-id4441-5425648139094-71818031273.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/not-edit.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/edit-yes.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/exit-draw.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/no-image.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/dugme-saznaj-vise.png",
+        "https://img.halooglasi.com/slike/promo/HO-strajk-3.jpg",
+        "https://img.halooglasi.com/slike/oglasi/Thumbs/261215/l/odlicna-garsonjera---medakovic-id4441-5425648139094-71818031273.jpg",
+        "https://img.halooglasi.com/slike/kategorije/nekretnine-share-image-2.png",
+        "https://img.halooglasi.com",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261204/m/kompletno-namestena-garsonjera-kod-okretnice-5425648054573-71817925707.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/250801/m/garsonjera-5425645851668-71812485321.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261215/m/izdajem-stan-na-banjici-5425648139812-71818033677.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/vozdovac-sumice-dusanovac-veliki-studio-35m2-5425645408111-71817991121.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261113/m/izdavanje-2-0-stana-vozdovac-5425647979145-71817677766.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/250604/m/vozdovac-jednosoban-stan-5425644801831-71811877670.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261213/m/izdaje-se-jednosoban-stan-tekeriska-18a-5425648130899-71818012695.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261211/m/vozdovac-kumodraz-2-farmaceuski-fakultet-5425634831307-71817990924.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/260603/m/stan-u-najlepsem-delu-konjarnika-id1162-5425647232703-71815963283.jpg"
+      ],
+      "image_url": "https://img.halooglasi.com//slike/oglasi/Thumbs/261215/m/odlicna-garsonjera---medakovic-id4441-5425648139094-71818031273.jpg",
+      "expected_image_count": null,
+      "price_eur": 320,
+      "address": "Ignjata Joba",
+      "neighborhood": "Medaković 1",
+      "formatted_address": "Ignjata Joba",
+      "approximate_location": true,
+      "lat": 44.7768995,
+      "lon": 20.4896103,
+      "area_m2": null,
+      "rooms": null,
+      "furnished": null,
+      "heating": "TA",
+      "average_minutes": 45.5,
+      "destination_averages": [
+        53.9,
+        37.0
+      ],
+      "worst_sample_minutes": 59.6,
+      "sample_times": [
+        "07:30",
+        "09:00",
+        "14:00",
+        "17:00"
+      ],
+      "route_samples": {
+        "0": [
+          48.6,
+          59.6,
+          54.6,
+          52.6
+        ],
+        "1": [
+          34.4,
+          42.0,
+          33.4,
+          38.4
+        ]
+      },
+      "routing_method": "Belgrade GTFS + approximate walking",
+      "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
+    },
+    {
       "id": "halo_oglasi:5425646764001",
       "source": "halo_oglasi",
       "source_id": "5425646764001",
@@ -86151,7 +87303,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-11-20T03:32:24.203094+01:00",
-      "last_seen_in_search_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
       "last_active_check_at": "2026-11-20T03:32:24.203094+01:00",
       "last_gallery_refresh_at": "2026-11-20T03:32:24.203094+01:00"
     },
@@ -91858,6 +93010,78 @@
       "last_gallery_refresh_at": "2026-11-14T21:58:20.492743+01:00"
     },
     {
+      "id": "halo_oglasi:5425645155884",
+      "source": "halo_oglasi",
+      "source_id": "5425645155884",
+      "title": "Izadjem namjestenu garsonjeru",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/izadjem-namjestenu-garsonjeru/5425645155884?kid=3",
+      "images": [
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/250120/m/izadjem-namjestenu-garsonjeru-5425645155884-71810552969.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/not-edit.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/edit-yes.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/exit-draw.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/no-image.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/dugme-saznaj-vise.png",
+        "https://img.halooglasi.com/slike/promo/HO-strajk-3.jpg",
+        "https://img.halooglasi.com/slike/oglasi/Thumbs/250120/l/izadjem-namjestenu-garsonjeru-5425645155884-71810552969.jpg",
+        "https://img.halooglasi.com/slike/kategorije/nekretnine-share-image-2.png",
+        "https://img.halooglasi.com",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/izdajem-studio-namesten-stan-sa-parking-mesto-5425648137403-71818022920.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/241201/m/garsonjera-27m2-5425643151428-71810151104.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261127/m/garsonjera-mirjevo-32m-ul-16-oktobra-5425648045891-71817842540.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/241019/m/m-bulevar-1-5---32m2-namesten-sa-parkingom-5425644892284-71809744198.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/250418/m/moderna-i-svetla-garsonjera-u-centru-beograda-5425645288000-71811432589.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/250708/m/kompletno-namesten-jednosoban-stan-kod-djerma-5425645744095-71812227063.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261204/m/siri-centar---mirjevo-69988-5425648087082-71817924861.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/260924/m/sjajna-ponuda-na-bulevaru-kralja-aleksandra-s-5425646942667-71817117944.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/240126/m/konjarnik-aviv-trc-stan-sa-pogledom-na-dunav-5425644097906-71806943198.jpg"
+      ],
+      "image_url": "https://img.halooglasi.com//slike/oglasi/Thumbs/250120/m/izadjem-namjestenu-garsonjeru-5425645155884-71810552969.jpg",
+      "expected_image_count": null,
+      "price_eur": 350,
+      "address": "Dragoslava Srejovica 90G",
+      "neighborhood": "Mirijevo",
+      "formatted_address": "Dragoslava Srejovica 90G",
+      "approximate_location": true,
+      "lat": 44.7991724,
+      "lon": 20.5251161,
+      "area_m2": null,
+      "rooms": null,
+      "furnished": null,
+      "heating": null,
+      "average_minutes": 46.4,
+      "destination_averages": [
+        53.4,
+        39.3
+      ],
+      "worst_sample_minutes": 55.8,
+      "sample_times": [
+        "07:30",
+        "09:00",
+        "14:00",
+        "17:00"
+      ],
+      "route_samples": {
+        "0": [
+          55.8,
+          50.6,
+          54.6,
+          52.6
+        ],
+        "1": [
+          40.4,
+          39.2,
+          38.4,
+          39.2
+        ]
+      },
+      "routing_method": "Belgrade GTFS + approximate walking",
+      "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
+    },
+    {
       "id": "halo_oglasi:5425634624135",
       "source": "halo_oglasi",
       "source_id": "5425634624135",
@@ -92000,6 +93224,78 @@
       "last_seen_in_search_at": "2026-12-06T03:43:42.774890+01:00",
       "last_active_check_at": "2026-11-30T10:45:09.054824+01:00",
       "last_gallery_refresh_at": "2026-11-30T10:45:09.054824+01:00"
+    },
+    {
+      "id": "halo_oglasi:5425644892284",
+      "source": "halo_oglasi",
+      "source_id": "5425644892284",
+      "title": "M. Bulevar, 1.5 - 32m2, namešten, sa parkingom",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/m-bulevar-1-5---32m2-namesten-sa-parkingom/5425644892284?kid=3",
+      "images": [
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/241019/m/m-bulevar-1-5---32m2-namesten-sa-parkingom-5425644892284-71809744198.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/not-edit.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/edit-yes.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/exit-draw.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/no-image.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/dugme-saznaj-vise.png",
+        "https://img.halooglasi.com/slike/promo/HO-strajk-3.jpg",
+        "https://img.halooglasi.com/slike/oglasi/Thumbs/241019/l/m-bulevar-1-5---32m2-namesten-sa-parkingom-5425644892284-71809744198.jpg",
+        "https://img.halooglasi.com/slike/kategorije/nekretnine-share-image-2.png",
+        "https://img.halooglasi.com",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/230411/m/cvetkova-pijaca-bulevar-kralja-aleksandra-5425642079508-71803902625.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/240926/m/nov-lux-stan-35-m2-5425634361079-71809530377.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/izdajem-studio-namesten-stan-sa-parking-mesto-5425648137403-71818022920.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/241201/m/garsonjera-27m2-5425643151428-71810151104.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261204/m/siri-centar---mirjevo-69988-5425648087082-71817924861.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261211/m/izdajem-stan-na-duzi-rok-5425645717871-71817993883.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/260924/m/sjajna-ponuda-na-bulevaru-kralja-aleksandra-s-5425646942667-71817117944.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/240126/m/konjarnik-aviv-trc-stan-sa-pogledom-na-dunav-5425644097906-71806943198.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261127/m/garsonjera-mirjevo-32m-ul-16-oktobra-5425648045891-71817842540.jpg"
+      ],
+      "image_url": "https://img.halooglasi.com//slike/oglasi/Thumbs/241019/m/m-bulevar-1-5---32m2-namesten-sa-parkingom-5425644892284-71809744198.jpg",
+      "expected_image_count": null,
+      "price_eur": 400,
+      "address": "Gradište",
+      "neighborhood": "Mirijevo",
+      "formatted_address": "Gradište",
+      "approximate_location": true,
+      "lat": 44.7967814,
+      "lon": 20.5268561,
+      "area_m2": null,
+      "rooms": null,
+      "furnished": true,
+      "heating": null,
+      "average_minutes": 46.4,
+      "destination_averages": [
+        53.4,
+        39.3
+      ],
+      "worst_sample_minutes": 55.8,
+      "sample_times": [
+        "07:30",
+        "09:00",
+        "14:00",
+        "17:00"
+      ],
+      "route_samples": {
+        "0": [
+          55.8,
+          50.6,
+          54.6,
+          52.6
+        ],
+        "1": [
+          40.4,
+          39.2,
+          38.4,
+          39.2
+        ]
+      },
+      "routing_method": "Belgrade GTFS + approximate walking",
+      "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
     },
     {
       "id": "4zida:6afec5d5e8807dbfde01c976",
@@ -92235,7 +93531,7 @@
       "first_seen_at": "2026-11-14T17:38:04.011888+01:00",
       "last_seen_in_search_at": "2026-11-16T07:10:33.610131+01:00",
       "last_active_check_at": "2026-11-14T17:38:04.011888+01:00",
-      "last_gallery_refresh_at": "2026-12-11T02:56:49.760933+01:00"
+      "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
     },
     {
       "id": "halo_oglasi:5425647958262",
@@ -93786,7 +95082,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-11-26T22:59:31.345467+01:00",
-      "last_seen_in_search_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
       "last_active_check_at": "2026-11-26T22:59:31.345467+01:00",
       "last_gallery_refresh_at": "2026-11-26T22:59:31.345467+01:00"
     },
@@ -102638,6 +103934,78 @@
       "last_gallery_refresh_at": "2026-11-27T05:07:32.595589+01:00"
     },
     {
+      "id": "halo_oglasi:5425648145672",
+      "source": "halo_oglasi",
+      "source_id": "5425648145672",
+      "title": "Mirijevo-garsonjera sa parkingom",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/mirijevo-garsonjera-sa-parkingom/5425648145672?kid=1",
+      "images": [
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/mirijevo-garsonjera-sa-parkingom-5425648145672-71818037984.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/not-edit.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/edit-yes.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/exit-draw.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/no-image.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/dugme-saznaj-vise.png",
+        "https://img.halooglasi.com/slike/promo/HO-strajk-3.jpg",
+        "https://img.halooglasi.com/slike/oglasi/Thumbs/261216/l/mirijevo-garsonjera-sa-parkingom-5425648145672-71818037984.jpg",
+        "https://img.halooglasi.com/slike/kategorije/nekretnine-share-image-2.png",
+        "https://img.halooglasi.com",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/241201/m/garsonjera-27m2-5425643151428-71810151104.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/250120/m/izadjem-namjestenu-garsonjeru-5425645155884-71810552969.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261215/m/bulbuder-dimitrija-tucovica-1-0-40m2-id3731-5425648142159-71818032324.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/240630/m/izdavanje-namestenog-stana-u-mirijevu-5425644589867-71808706400.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/260123/m/izdajem-garsonjeru-u-cvetanovoj-cupriji-5425646667747-71814451224.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/240507/m/veliki-mokri-lug-5425644412814-71808125246.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/250719/m/stan-kod-liona-5425645789646-71812344632.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/odlican-stan-s-prelepim-pogledom-dve-spavace-5425648147026-71818043375.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261111/m/izdajem-prazan-stan-u-mirijevu-od-50m2-kod-dz-5425647968315-71817649033.jpg"
+      ],
+      "image_url": "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/mirijevo-garsonjera-sa-parkingom-5425648145672-71818037984.jpg",
+      "expected_image_count": null,
+      "price_eur": 300,
+      "address": "25 m",
+      "neighborhood": "Mirijevo",
+      "formatted_address": "25 m",
+      "approximate_location": true,
+      "lat": 44.7944854,
+      "lon": 20.527983,
+      "area_m2": null,
+      "rooms": null,
+      "furnished": true,
+      "heating": "EG",
+      "average_minutes": 48.8,
+      "destination_averages": [
+        56.1,
+        41.5
+      ],
+      "worst_sample_minutes": 66.6,
+      "sample_times": [
+        "07:30",
+        "09:00",
+        "14:00",
+        "17:00"
+      ],
+      "route_samples": {
+        "0": [
+          66.6,
+          50.6,
+          54.6,
+          52.6
+        ],
+        "1": [
+          49.2,
+          39.2,
+          38.4,
+          39.2
+        ]
+      },
+      "routing_method": "Belgrade GTFS + approximate walking",
+      "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
+    },
+    {
       "id": "halo_oglasi:5425648006429",
       "source": "halo_oglasi",
       "source_id": "5425648006429",
@@ -106856,6 +108224,78 @@
       "last_gallery_refresh_at": "2026-09-06T21:00:31.650040+02:00"
     },
     {
+      "id": "halo_oglasi:5425648134761",
+      "source": "halo_oglasi",
+      "source_id": "5425648134761",
+      "title": "Jednosoban kod Lidla u Železniku",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/jednosoban-kod-lidla-u-zelezniku/5425648134761?kid=4",
+      "images": [
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/garsonjera-kod-lidla-u-zelezniku-5425648134761-71818022244.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/not-edit.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/edit-yes.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/exit-draw.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/no-image.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/dugme-saznaj-vise.png",
+        "https://img.halooglasi.com/slike/promo/HO-strajk-3.jpg",
+        "https://img.halooglasi.com/slike/oglasi/Thumbs/261214/l/garsonjera-kod-lidla-u-zelezniku-5425648134761-71818022244.jpg",
+        "https://img.halooglasi.com/slike/kategorije/nekretnine-share-image-2.png",
+        "https://img.halooglasi.com",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/stari-grad-novi-dorcol---lux-garsonjera-garaz-5425648146637-71818044969.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261204/m/novi-beograd---stari-merkator-66179-5425648077284-71817926079.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261113/m/vracar-hadzi-melentijeva-90m2-id2619-5425647975968-71817669744.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261123/m/novorenovirani-4-0-stan87-mpedje-milosavljevi-5425648030061-71817799750.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261209/m/63m-2-0-dorcol-kod-25-maja-jn000581-5425648112676-71817974927.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/siri-centar---vozdovac-70097-5425648147041-71818044200.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/prijatna-pet-friendly-garsonjera-na-dorcolu-5425648146616-71818043951.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/kod-air-port-city-lux-terasa-15-m2-pet-frien-5425648147492-71818043288.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/31m2-polunamesten-novogradnja-5425648146600-71818042305.jpg"
+      ],
+      "image_url": "https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/garsonjera-kod-lidla-u-zelezniku-5425648134761-71818022244.jpg",
+      "expected_image_count": null,
+      "price_eur": 350,
+      "address": "Stjepana Supanca",
+      "neighborhood": "Železnik",
+      "formatted_address": "Stjepana Supanca",
+      "approximate_location": true,
+      "lat": 44.7300217,
+      "lon": 20.3762722,
+      "area_m2": null,
+      "rooms": null,
+      "furnished": true,
+      "heating": null,
+      "average_minutes": 49.6,
+      "destination_averages": [
+        55.6,
+        43.5
+      ],
+      "worst_sample_minutes": 59.6,
+      "sample_times": [
+        "07:30",
+        "09:00",
+        "14:00",
+        "17:00"
+      ],
+      "route_samples": {
+        "0": [
+          55.8,
+          59.6,
+          54.6,
+          52.6
+        ],
+        "1": [
+          43.2,
+          43.4,
+          43.2,
+          44.2
+        ]
+      },
+      "routing_method": "Belgrade GTFS + approximate walking",
+      "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
+    },
+    {
       "id": "halo_oglasi:5425648100960",
       "source": "halo_oglasi",
       "source_id": "5425648100960",
@@ -106995,7 +108435,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-11-30T23:56:36.852168+01:00",
-      "last_seen_in_search_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
       "last_active_check_at": "2026-11-30T23:56:36.852168+01:00",
       "last_gallery_refresh_at": "2026-11-30T23:56:36.852168+01:00"
     },
@@ -110436,7 +111876,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-10-17T19:01:45.577023+02:00",
-      "last_seen_in_search_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
       "last_active_check_at": "2026-10-17T19:01:45.577023+02:00",
       "last_gallery_refresh_at": "2026-10-17T19:01:45.577023+02:00"
     },
@@ -112848,7 +114288,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-11-27T23:38:18.647508+01:00",
-      "last_seen_in_search_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
       "last_active_check_at": "2026-11-27T23:38:18.647508+01:00",
       "last_gallery_refresh_at": "2026-11-27T23:38:18.647508+01:00"
     },
@@ -114320,6 +115760,78 @@
       "last_seen_in_search_at": "2026-12-11T02:56:49.760933+01:00",
       "last_active_check_at": "2026-12-09T20:20:45.998171+01:00",
       "last_gallery_refresh_at": "2026-12-09T20:20:45.998171+01:00"
+    },
+    {
+      "id": "halo_oglasi:5425646623501",
+      "source": "halo_oglasi",
+      "source_id": "5425646623501",
+      "title": "Izdajem nov namešten jednosoban stan u Višnjičkoj",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/izdajem-nov-namesten-jednosoban-stan-u-visnji/5425646623501?kid=3",
+      "images": [
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/260113/m/izdajem-nov-namesten-jednosoban-stan-u-visnji-5425646623501-71814339416.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/not-edit.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/edit-yes.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/exit-draw.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/no-image.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/dugme-saznaj-vise.png",
+        "https://img.halooglasi.com/slike/promo/HO-strajk-3.jpg",
+        "https://img.halooglasi.com/slike/oglasi/Thumbs/260113/l/izdajem-nov-namesten-jednosoban-stan-u-visnji-5425646623501-71814339416.jpg",
+        "https://img.halooglasi.com/slike/kategorije/nekretnine-share-image-2.png",
+        "https://img.halooglasi.com",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/140509/m/izdajem-nov-namesten-stan-u-krnjaci-3035583-3958319.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/250801/m/izdajem-jednoiposoban-stan-5425645850378-71812483249.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261202/m/izdajem-kompletno-renoviran-1-5-stan-borca-5425648075314-71817894915.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261211/m/krnjaca-jednoiposoban-stan-5425648121423-71817996081.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/260618/m/2-0-pr2-namesten-50-m2t10d30m2-5425647297587-71816122580.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/260726/m/kod-vuka-40m2-400e-sa-troskovima-5425635630580-71816504568.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/200810/m/izdavanje-visnjica-namesten-dvosoban-50kvm-15-5425635819500-71792339307.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/231227/m/krnjaca-grge-andrijanovica-5425644020847-71806714611.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261207/m/izdajem-luksuzan-stan-5425648102199-71817953433.jpg"
+      ],
+      "image_url": "https://img.halooglasi.com//slike/oglasi/Thumbs/260113/m/izdajem-nov-namesten-jednosoban-stan-u-visnji-5425646623501-71814339416.jpg",
+      "expected_image_count": null,
+      "price_eur": 400,
+      "address": "Višnjička, 115a",
+      "neighborhood": "Višnjička Banja",
+      "formatted_address": "Višnjička, 115a",
+      "approximate_location": true,
+      "lat": 44.8209978,
+      "lon": 20.5345111,
+      "area_m2": null,
+      "rooms": null,
+      "furnished": true,
+      "heating": null,
+      "average_minutes": 51.0,
+      "destination_averages": [
+        58.7,
+        43.3
+      ],
+      "worst_sample_minutes": 65.6,
+      "sample_times": [
+        "07:30",
+        "09:00",
+        "14:00",
+        "17:00"
+      ],
+      "route_samples": {
+        "0": [
+          55.8,
+          50.6,
+          65.6,
+          62.9
+        ],
+        "1": [
+          39.4,
+          39.2,
+          45.4,
+          49.1
+        ]
+      },
+      "routing_method": "Belgrade GTFS + approximate walking",
+      "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
     },
     {
       "id": "halo_oglasi:5425647725222",
@@ -120323,6 +121835,78 @@
       "last_gallery_refresh_at": "2026-12-08T21:56:29.629013+01:00"
     },
     {
+      "id": "halo_oglasi:5425648122551",
+      "source": "halo_oglasi",
+      "source_id": "5425648122551",
+      "title": "Novi Beograd - Ledine #69961",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---ledine-69961/5425648122551?kid=4",
+      "images": [
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261211/m/novi-beograd---ledine-69961-5425648122551-71817996625.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/not-edit.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/edit-yes.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/exit-draw.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/no-image.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/dugme-saznaj-vise.png",
+        "https://img.halooglasi.com/slike/promo/HO-strajk-3.jpg",
+        "https://img.halooglasi.com/slike/oglasi/Thumbs/261211/l/novi-beograd---ledine-69961-5425648122551-71817996625.jpg",
+        "https://img.halooglasi.com/slike/kategorije/nekretnine-share-image-2.png",
+        "https://img.halooglasi.com",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/stari-grad-novi-dorcol---lux-garsonjera-garaz-5425648146637-71818044969.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261204/m/novi-beograd---stari-merkator-66179-5425648077284-71817926079.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261113/m/vracar-hadzi-melentijeva-90m2-id2619-5425647975968-71817669744.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261123/m/novorenovirani-4-0-stan87-mpedje-milosavljevi-5425648030061-71817799750.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261209/m/63m-2-0-dorcol-kod-25-maja-jn000581-5425648112676-71817974927.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/siri-centar---vozdovac-70097-5425648147041-71818044200.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/prijatna-pet-friendly-garsonjera-na-dorcolu-5425648146616-71818043951.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/kod-air-port-city-lux-terasa-15-m2-pet-frien-5425648147492-71818043288.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/31m2-polunamesten-novogradnja-5425648146600-71818042305.jpg"
+      ],
+      "image_url": "https://img.halooglasi.com//slike/oglasi/Thumbs/261211/m/novi-beograd---ledine-69961-5425648122551-71817996625.jpg",
+      "expected_image_count": null,
+      "price_eur": 350,
+      "address": "Ticijanova",
+      "neighborhood": "Ledine",
+      "formatted_address": "Ticijanova",
+      "approximate_location": true,
+      "lat": 44.7996986,
+      "lon": 20.3348651,
+      "area_m2": null,
+      "rooms": null,
+      "furnished": null,
+      "heating": null,
+      "average_minutes": 52.7,
+      "destination_averages": [
+        55.8,
+        49.6
+      ],
+      "worst_sample_minutes": 61.2,
+      "sample_times": [
+        "07:30",
+        "09:00",
+        "14:00",
+        "17:00"
+      ],
+      "route_samples": {
+        "0": [
+          55.8,
+          50.6,
+          55.6,
+          61.2
+        ],
+        "1": [
+          44.9,
+          47.9,
+          54.9,
+          50.9
+        ]
+      },
+      "routing_method": "Belgrade GTFS + approximate walking",
+      "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
+    },
+    {
       "id": "halo_oglasi:5425645121718",
       "source": "halo_oglasi",
       "source_id": "5425645121718",
@@ -121476,7 +123060,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-06T20:11:51.991774+01:00",
-      "last_seen_in_search_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
       "last_active_check_at": "2026-12-06T20:11:51.991774+01:00",
       "last_gallery_refresh_at": "2026-12-06T20:11:51.991774+01:00"
     },
@@ -128286,7 +129870,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-03T12:59:02.600471+01:00",
-      "last_seen_in_search_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
       "last_active_check_at": "2026-12-03T12:59:02.600471+01:00",
       "last_gallery_refresh_at": "2026-12-03T12:59:02.600471+01:00"
     },
@@ -130823,6 +132407,137 @@
       "last_gallery_refresh_at": "2026-11-26T13:51:32.708115+01:00"
     },
     {
+      "id": "halo_oglasi:5425648147022",
+      "source": "halo_oglasi",
+      "source_id": "5425648147022",
+      "title": "Rakovica - odličan stan 32m2",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/rakovica---odlican-stan-32m2/5425648147022?kid=1",
+      "images": [
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/rakovica-knezevska---odlican-stan-32m2-5425648147022-71818043351.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/not-edit.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/edit-yes.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/exit-draw.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/no-image.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/dugme-saznaj-vise.png",
+        "https://img.halooglasi.com/slike/promo/HO-strajk-3.jpg",
+        "https://img.halooglasi.com/slike/oglasi/Thumbs/261216/l/rakovica-knezevska---odlican-stan-32m2-5425648147022-71818043351.jpg",
+        "https://img.halooglasi.com/slike/kategorije/nekretnine-share-image-2.png",
+        "https://img.halooglasi.com",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/240820/m/izdaje-se-stan-studentima-na-miljakovcu-5425644727434-71809174491.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/5-namesten-petlovo-brdo-sa-troskovima-5425648134677-71818015344.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261204/m/kompletno-namesten-parking-mesto-5425648087090-71817925141.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261211/m/roze-luksemburg-miljakovac-5425648121396-71817993518.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/260515/m/povoljno-vidikovac-5425635651967-71815750302.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/260817/m/garsonjera-za-poslovni-prostor-5425647431465-71816720446.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/260505/m/jednoipsoban-stan-u-zgradi-5425647108044-71815632202.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/260508/m/garsonjera-petlovo-brdo-5425647121439-71815664419.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/garsonjera-labudovo-brdo-5425648133866-71818014144.jpg"
+      ],
+      "image_url": "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/rakovica-knezevska---odlican-stan-32m2-5425648147022-71818043351.jpg",
+      "expected_image_count": null,
+      "price_eur": 300,
+      "address": "Kneževačka",
+      "neighborhood": "Kneževac",
+      "formatted_address": "Kneževačka",
+      "approximate_location": true,
+      "lat": 44.7354941,
+      "lon": 20.4291818,
+      "area_m2": null,
+      "rooms": null,
+      "furnished": true,
+      "heating": null,
+      "average_minutes": 55.6,
+      "destination_averages": [
+        64.8,
+        46.4
+      ],
+      "worst_sample_minutes": 66.6,
+      "sample_times": [
+        "07:30",
+        "09:00",
+        "14:00",
+        "17:00"
+      ],
+      "route_samples": {
+        "0": [
+          66.6,
+          61.6,
+          65.6,
+          65.6
+        ],
+        "1": [
+          50.4,
+          44.4,
+          45.4,
+          45.4
+        ]
+      },
+      "routing_method": "Belgrade GTFS + approximate walking",
+      "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
+    },
+    {
+      "id": "4zida:6b22bcc76a5128f9380a171f",
+      "source": "4zida",
+      "source_id": "6b22bcc76a5128f9380a171f",
+      "title": "Jednosoban stan za izdavanje, Kneževačka, 300€, 32m²",
+      "url": "https://www.4zida.rs/izdavanje-stanova/knezevac-rakovica-opstina-beograd/jednosoban-stan/6b22bcc76a5128f9380a171f",
+      "images": [
+        "https://resizer2.4zida.rs/IFXHTBItnjRn2IHs_67ngv_6TaGDPgnYBak1SH9C8C8/rs:fit:1920:1080:0/bG9jYWw6Ly8vNmIyMmJjYzc2YTUxMjhmOTM4MGExNzFmLzdiNzRlZDk3Nzlfd20.jpeg",
+        "https://resizer2.4zida.rs/Z42ul6vphqVntxNwv8rT6NxJejM01LsfjyHJJjD-nSQ/rs:fit:1920:1080:0/bG9jYWw6Ly8vNmIyMmJjYzc2YTUxMjhmOTM4MGExNzFmLzQzMTY4MTZhOWVfd20.jpeg",
+        "https://resizer2.4zida.rs/n2_dACOitXf5h7MjJXWZWleq8o-LRXFmPd0UOw_bwps/rs:fit:1920:1080:0/bG9jYWw6Ly8vNmIyMmJjYzc2YTUxMjhmOTM4MGExNzFmL2MwMmNmYjE0YmVfd20.jpeg",
+        "https://resizer2.4zida.rs/0XLkUR4PPI-AP8Q5B0LqE8glPLVpIdoFue3iu6QGBus/rs:fit:1920:1080:0/bG9jYWw6Ly8vNmIyMmJjYzc2YTUxMjhmOTM4MGExNzFmL2M2YzYxNmJhNzdfd20.jpeg",
+        "https://resizer2.4zida.rs/TGa_Jw76OLRqEWFprgDSShfj2D0lw3W-U3NphmX3_To/rs:fit:1920:1080:0/bG9jYWw6Ly8vNmIyMmJjYzc2YTUxMjhmOTM4MGExNzFmL2MzZDI5ZWZkZjFfd20.jpeg",
+        "https://resizer2.4zida.rs/73w642K1YiI87QDmzKA2F3WnOzjjgwIWiKu5_NcoHZY/rs:fit:1920:1080:0/bG9jYWw6Ly8vNmIyMmJjYzc2YTUxMjhmOTM4MGExNzFmLzQwOWExZWQxN2Nfd20.jpeg"
+      ],
+      "image_url": "https://resizer2.4zida.rs/IFXHTBItnjRn2IHs_67ngv_6TaGDPgnYBak1SH9C8C8/rs:fit:1920:1080:0/bG9jYWw6Ly8vNmIyMmJjYzc2YTUxMjhmOTM4MGExNzFmLzdiNzRlZDk3Nzlfd20.jpeg",
+      "expected_image_count": null,
+      "price_eur": 300,
+      "address": "Kneževačka",
+      "neighborhood": "Kneževac",
+      "formatted_address": "Kneževačka",
+      "approximate_location": true,
+      "lat": 44.736073387919184,
+      "lon": 20.429767848759997,
+      "area_m2": 32.0,
+      "rooms": "Garsonjera",
+      "furnished": true,
+      "heating": "Etažno",
+      "average_minutes": 55.6,
+      "destination_averages": [
+        64.8,
+        46.4
+      ],
+      "worst_sample_minutes": 66.6,
+      "sample_times": [
+        "07:30",
+        "09:00",
+        "14:00",
+        "17:00"
+      ],
+      "route_samples": {
+        "0": [
+          66.6,
+          61.6,
+          65.6,
+          65.6
+        ],
+        "1": [
+          50.4,
+          44.4,
+          45.4,
+          45.4
+        ]
+      },
+      "routing_method": "Belgrade GTFS + approximate walking",
+      "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
+    },
+    {
       "id": "halo_oglasi:5425648119144",
       "source": "halo_oglasi",
       "source_id": "5425648119144",
@@ -131710,7 +133425,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-09-07T22:47:48.604139+02:00",
-      "last_seen_in_search_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
       "last_active_check_at": "2026-09-07T22:47:48.604139+02:00",
       "last_gallery_refresh_at": "2026-09-07T22:47:48.604139+02:00"
     },
@@ -134446,7 +136161,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-08T00:45:23.697320+01:00",
-      "last_seen_in_search_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
       "last_active_check_at": "2026-12-08T00:45:23.697320+01:00",
       "last_gallery_refresh_at": "2026-12-08T00:45:23.697320+01:00"
     },
@@ -135866,7 +137581,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-04T08:47:12.491800+01:00",
-      "last_seen_in_search_at": "2026-12-11T02:56:49.760933+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
       "last_active_check_at": "2026-12-04T08:47:12.491800+01:00",
       "last_gallery_refresh_at": "2026-12-04T08:47:12.491800+01:00"
     },
@@ -137510,6 +139225,78 @@
       "last_gallery_refresh_at": "2026-10-02T18:48:09.967413+02:00"
     },
     {
+      "id": "halo_oglasi:5425647121439",
+      "source": "halo_oglasi",
+      "source_id": "5425647121439",
+      "title": "Garsonjera Petlovo brdo",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/garsonjera-petlovo-brdo/5425647121439?kid=1",
+      "images": [
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/260508/m/garsonjera-petlovo-brdo-5425647121439-71815664419.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/not-edit.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/edit-yes.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/exit-draw.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/no-image.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/dugme-saznaj-vise.png",
+        "https://img.halooglasi.com/slike/promo/HO-strajk-3.jpg",
+        "https://img.halooglasi.com/slike/oglasi/Thumbs/260508/l/garsonjera-petlovo-brdo-5425647121439-71815664419.jpg",
+        "https://img.halooglasi.com/slike/kategorije/nekretnine-share-image-2.png",
+        "https://img.halooglasi.com",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/240820/m/izdaje-se-stan-studentima-na-miljakovcu-5425644727434-71809174491.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/rakovica-knezevska---odlican-stan-32m2-5425648147022-71818043351.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261204/m/kompletno-namesten-parking-mesto-5425648087090-71817925141.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/260515/m/povoljno-vidikovac-5425635651967-71815750302.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/garsonjera-labudovo-brdo-5425648133866-71818014144.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261203/m/vidikovac-izdaje-se-stan-id1280-5425648082010-71817912221.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261013/m/siri-centar---petlovo-brdo-62410-5425647820274-71817319370.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261204/m/novi-beograd---stari-merkator-66179-5425648077284-71817926079.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261113/m/vracar-hadzi-melentijeva-90m2-id2619-5425647975968-71817669744.jpg"
+      ],
+      "image_url": "https://img.halooglasi.com//slike/oglasi/Thumbs/260508/m/garsonjera-petlovo-brdo-5425647121439-71815664419.jpg",
+      "expected_image_count": null,
+      "price_eur": 270,
+      "address": "Oplenacka",
+      "neighborhood": "Petlovo brdo",
+      "formatted_address": "Oplenacka",
+      "approximate_location": true,
+      "lat": 44.7261568,
+      "lon": 20.4258908,
+      "area_m2": null,
+      "rooms": null,
+      "furnished": true,
+      "heating": null,
+      "average_minutes": 57.4,
+      "destination_averages": [
+        64.8,
+        50.0
+      ],
+      "worst_sample_minutes": 66.6,
+      "sample_times": [
+        "07:30",
+        "09:00",
+        "14:00",
+        "17:00"
+      ],
+      "route_samples": {
+        "0": [
+          66.6,
+          61.6,
+          65.6,
+          65.6
+        ],
+        "1": [
+          50.4,
+          50.4,
+          48.2,
+          51.2
+        ]
+      },
+      "routing_method": "Belgrade GTFS + approximate walking",
+      "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
+    },
+    {
       "id": "halo_oglasi:5425647658866",
       "source": "halo_oglasi",
       "source_id": "5425647658866",
@@ -138089,7 +139876,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-11-13T11:05:20.173584+01:00",
-      "last_seen_in_search_at": "2026-11-18T08:10:40.334816+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
       "last_active_check_at": "2026-11-13T11:05:20.173584+01:00",
       "last_gallery_refresh_at": "2026-11-13T11:05:20.173584+01:00"
     },
@@ -139119,6 +140906,78 @@
       "last_seen_in_search_at": "2026-11-26T13:51:32.708115+01:00",
       "last_active_check_at": "2026-11-21T16:33:25.443247+01:00",
       "last_gallery_refresh_at": "2026-11-21T16:33:25.443247+01:00"
+    },
+    {
+      "id": "halo_oglasi:5425648133866",
+      "source": "halo_oglasi",
+      "source_id": "5425648133866",
+      "title": "Garsonjera, Labudovo brdo",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/garsonjera-labudovo-brdo/5425648133866",
+      "images": [
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/garsonjera-labudovo-brdo-5425648133866-71818014144.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/not-edit.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/edit-yes.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/exit-draw.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/no-image.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/dugme-saznaj-vise.png",
+        "https://img.halooglasi.com/slike/promo/HO-strajk-3.jpg",
+        "https://img.halooglasi.com/slike/oglasi/Thumbs/261214/l/garsonjera-labudovo-brdo-5425648133866-71818014144.jpg",
+        "https://img.halooglasi.com/slike/kategorije/nekretnine-share-image-2.png",
+        "https://img.halooglasi.com",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/260817/m/garsonjera-za-poslovni-prostor-5425647431465-71816720446.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261203/m/vidikovac-izdaje-se-stan-id1280-5425648082010-71817912221.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/5-namesten-petlovo-brdo-sa-troskovima-5425648134677-71818015344.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/260505/m/jednoipsoban-stan-u-zgradi-5425647108044-71815632202.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/240820/m/izdaje-se-stan-studentima-na-miljakovcu-5425644727434-71809174491.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261216/m/rakovica-knezevska---odlican-stan-32m2-5425648147022-71818043351.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261204/m/kompletno-namesten-parking-mesto-5425648087090-71817925141.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/260508/m/garsonjera-petlovo-brdo-5425647121439-71815664419.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261211/m/roze-luksemburg-miljakovac-5425648121396-71817993518.jpg"
+      ],
+      "image_url": "https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/garsonjera-labudovo-brdo-5425648133866-71818014144.jpg",
+      "expected_image_count": null,
+      "price_eur": 300,
+      "address": "17. oktobra",
+      "neighborhood": "Labudovo brdo",
+      "formatted_address": "17. oktobra",
+      "approximate_location": true,
+      "lat": 44.7282634,
+      "lon": 20.430642,
+      "area_m2": null,
+      "rooms": null,
+      "furnished": null,
+      "heating": null,
+      "average_minutes": 57.7,
+      "destination_averages": [
+        64.8,
+        50.5
+      ],
+      "worst_sample_minutes": 66.6,
+      "sample_times": [
+        "07:30",
+        "09:00",
+        "14:00",
+        "17:00"
+      ],
+      "route_samples": {
+        "0": [
+          66.6,
+          61.6,
+          65.6,
+          65.6
+        ],
+        "1": [
+          50.4,
+          50.4,
+          49.4,
+          52.0
+        ]
+      },
+      "routing_method": "Belgrade GTFS + approximate walking",
+      "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
+      "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
     },
     {
       "id": "halo_oglasi:5425648051256",
@@ -143084,7 +144943,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-09-22T14:51:16.227022+02:00",
-      "last_seen_in_search_at": "2026-09-23T08:35:59.317066+02:00",
+      "last_seen_in_search_at": "2026-12-16T19:51:30.406514+01:00",
       "last_active_check_at": "2026-09-22T14:51:16.227022+02:00",
       "last_gallery_refresh_at": "2026-09-22T14:51:16.227022+02:00"
     },
