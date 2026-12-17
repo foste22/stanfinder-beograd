@@ -1,11 +1,11 @@
 {
   "meta": {
-    "updated_at": "2026-12-17T19:42:21.441012+01:00",
+    "updated_at": "2026-12-17T23:34:02.041840+01:00",
     "max_price_eur": 400,
     "max_average_minutes": 60,
     "max_single_trip_minutes": 75,
-    "accepted_count": 2150,
-    "new_accepted_this_run": 8,
+    "accepted_count": 2154,
+    "new_accepted_this_run": 4,
     "sources": [
       "4zida",
       "nekretnine_rs",
@@ -15,18 +15,18 @@
     "pipeline_stats": {
       "4zida": {
         "candidates": 20,
-        "known_skipped": 9,
-        "retry_backoff_skipped": 2,
-        "unseen_selected": 9,
-        "parsed_ok": 9,
+        "known_skipped": 14,
+        "retry_backoff_skipped": 6,
+        "unseen_selected": 0,
+        "parsed_ok": 0,
         "no_photos": 0,
         "over_price": 0,
-        "geocoded_or_coords": 5,
-        "missing_coords": 4,
+        "geocoded_or_coords": 0,
+        "missing_coords": 0,
         "route_insufficient": 0,
         "over_average": 0,
         "over_single": 0,
-        "accepted": 5
+        "accepted": 0
       },
       "nekretnine_rs": {
         "candidates": 0,
@@ -44,15 +44,15 @@
         "accepted": 0
       },
       "halo_oglasi": {
-        "candidates": 94,
-        "known_skipped": 50,
-        "retry_backoff_skipped": 9,
-        "unseen_selected": 35,
-        "parsed_ok": 35,
+        "candidates": 95,
+        "known_skipped": 52,
+        "retry_backoff_skipped": 39,
+        "unseen_selected": 4,
+        "parsed_ok": 4,
         "no_photos": 0,
         "over_price": 0,
         "geocoded_or_coords": 3,
-        "missing_coords": 32,
+        "missing_coords": 1,
         "route_insufficient": 0,
         "over_average": 0,
         "over_single": 0,
@@ -61,28 +61,28 @@
       "oglasi_rs": {
         "candidates": 24,
         "known_skipped": 0,
-        "retry_backoff_skipped": 16,
-        "unseen_selected": 8,
-        "parsed_ok": 8,
+        "retry_backoff_skipped": 21,
+        "unseen_selected": 3,
+        "parsed_ok": 3,
         "no_photos": 0,
-        "over_price": 8,
-        "geocoded_or_coords": 0,
+        "over_price": 2,
+        "geocoded_or_coords": 1,
         "missing_coords": 0,
         "route_insufficient": 0,
         "over_average": 0,
         "over_single": 0,
-        "accepted": 0
+        "accepted": 1
       }
     },
     "total_by_source": {
       "4zida": 656,
-      "halo_oglasi": 1375,
-      "oglasi_rs": 115,
+      "halo_oglasi": 1378,
+      "oglasi_rs": 116,
       "nekretnine_rs": 4
     },
     "maintenance": {
       "hidden_no_photo": 0,
-      "gallery_checked": 0,
+      "gallery_checked": 1,
       "gallery_improved": 0,
       "active_checked": 12,
       "inactive_removed": 0
@@ -162,7 +162,7 @@
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-10-16T16:01:42.926749+02:00",
       "last_seen_in_search_at": "2026-10-19T08:59:13.085194+02:00",
-      "last_active_check_at": "2026-12-17T14:50:38.132945+01:00",
+      "last_active_check_at": "2026-12-17T23:34:02.041840+01:00",
       "last_gallery_refresh_at": "2026-10-16T16:01:42.926749+02:00"
     },
     {
@@ -234,7 +234,7 @@
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-11-30T01:53:33.819934+01:00",
       "last_seen_in_search_at": "2026-12-06T20:11:51.991774+01:00",
-      "last_active_check_at": "2026-12-17T14:50:38.132945+01:00",
+      "last_active_check_at": "2026-12-17T23:34:02.041840+01:00",
       "last_gallery_refresh_at": "2026-11-30T01:53:33.819934+01:00"
     },
     {
@@ -306,7 +306,7 @@
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-10-01T17:43:20.365547+02:00",
       "last_seen_in_search_at": "2026-10-02T13:24:05.072199+02:00",
-      "last_active_check_at": "2026-12-17T14:50:38.132945+01:00",
+      "last_active_check_at": "2026-12-17T23:34:02.041840+01:00",
       "last_gallery_refresh_at": "2026-10-01T17:43:20.365547+02:00"
     },
     {
@@ -399,7 +399,7 @@
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-10-01T22:35:14.576810+02:00",
       "last_seen_in_search_at": "2026-10-02T02:10:19.277821+02:00",
-      "last_active_check_at": "2026-12-17T14:50:38.132945+01:00",
+      "last_active_check_at": "2026-12-17T23:34:02.041840+01:00",
       "last_gallery_refresh_at": "2026-10-01T22:35:14.576810+02:00"
     },
     {
@@ -470,7 +470,7 @@
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-09-25T14:20:38.019421+02:00",
       "last_seen_in_search_at": "2026-10-01T17:43:20.365547+02:00",
-      "last_active_check_at": "2026-12-17T14:50:38.132945+01:00",
+      "last_active_check_at": "2026-12-17T23:34:02.041840+01:00",
       "last_gallery_refresh_at": "2026-09-25T14:20:38.019421+02:00"
     },
     {
@@ -542,7 +542,7 @@
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-09-19T20:49:08.615990+02:00",
       "last_seen_in_search_at": "2026-10-19T16:35:46.442091+02:00",
-      "last_active_check_at": "2026-12-17T14:50:38.132945+01:00",
+      "last_active_check_at": "2026-12-17T23:34:02.041840+01:00",
       "last_gallery_refresh_at": "2026-09-19T20:49:08.615990+02:00"
     },
     {
@@ -614,7 +614,7 @@
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-11-12T17:20:46.018440+01:00",
       "last_seen_in_search_at": "2026-11-16T17:04:06.669747+01:00",
-      "last_active_check_at": "2026-12-17T14:50:38.132945+01:00",
+      "last_active_check_at": "2026-12-17T23:34:02.041840+01:00",
       "last_gallery_refresh_at": "2026-11-12T17:20:46.018440+01:00"
     },
     {
@@ -674,7 +674,7 @@
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-10-13T01:35:06.707370+02:00",
       "last_seen_in_search_at": "2026-10-15T11:21:12.149959+02:00",
-      "last_active_check_at": "2026-12-17T14:50:38.132945+01:00",
+      "last_active_check_at": "2026-12-17T23:34:02.041840+01:00",
       "last_gallery_refresh_at": "2026-10-13T01:35:06.707370+02:00"
     },
     {
@@ -737,7 +737,7 @@
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-10-01T17:43:20.365547+02:00",
       "last_seen_in_search_at": "2026-10-02T13:24:05.072199+02:00",
-      "last_active_check_at": "2026-12-17T14:50:38.132945+01:00",
+      "last_active_check_at": "2026-12-17T23:34:02.041840+01:00",
       "last_gallery_refresh_at": "2026-10-01T17:43:20.365547+02:00"
     },
     {
@@ -809,7 +809,7 @@
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-10-15T20:22:55.146304+02:00",
       "last_seen_in_search_at": "2026-10-31T15:50:54.933238+01:00",
-      "last_active_check_at": "2026-12-17T14:50:38.132945+01:00",
+      "last_active_check_at": "2026-12-17T23:34:02.041840+01:00",
       "last_gallery_refresh_at": "2026-10-15T20:22:55.146304+02:00"
     },
     {
@@ -902,7 +902,7 @@
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-09-22T22:16:34.116018+02:00",
       "last_seen_in_search_at": "2026-10-21T02:05:21.935634+02:00",
-      "last_active_check_at": "2026-12-17T14:50:38.132945+01:00",
+      "last_active_check_at": "2026-12-17T23:34:02.041840+01:00",
       "last_gallery_refresh_at": "2026-09-22T22:16:34.116018+02:00"
     },
     {
@@ -974,7 +974,7 @@
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-09-14T12:33:58.719393+02:00",
       "last_seen_in_search_at": "2026-09-22T14:51:16.227022+02:00",
-      "last_active_check_at": "2026-12-17T14:50:38.132945+01:00",
+      "last_active_check_at": "2026-12-17T23:34:02.041840+01:00",
       "last_gallery_refresh_at": "2026-09-14T12:33:58.719393+02:00"
     },
     {
@@ -1467,7 +1467,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
       "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
     },
@@ -4235,7 +4235,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
       "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
     },
@@ -4839,6 +4839,78 @@
       "last_seen_in_search_at": "2026-10-06T04:53:50.009292+02:00",
       "last_active_check_at": "2026-10-17T21:15:11.018461+02:00",
       "last_gallery_refresh_at": "2026-10-02T18:48:09.967413+02:00"
+    },
+    {
+      "id": "halo_oglasi:5425645370401",
+      "source": "halo_oglasi",
+      "source_id": "5425645370401",
+      "title": "Lep stan na malom Tasmajdanu",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/lep-stan-na-malom-tasmajdanu/5425645370401?kid=3",
+      "images": [
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/250916/m/lep-stan-na-malom-tasmajdanu-5425645370401-71813003441.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/not-edit.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/edit-yes.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/exit-draw.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/no-image.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/dugme-saznaj-vise.png",
+        "https://img.halooglasi.com/slike/promo/HO-strajk-3.jpg",
+        "https://img.halooglasi.com/slike/oglasi/Thumbs/250916/l/lep-stan-na-malom-tasmajdanu-5425645370401-71813003441.jpg",
+        "https://img.halooglasi.com/slike/kategorije/nekretnine-share-image-2.png",
+        "https://img.halooglasi.com",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261217/m/karaburma-1-0-22-m-svi-troskovi-ukljuceni-5425648149034-71818049126.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261217/m/borca-nov-lep-namesten-stan-stan-aut-95-96-85-5425648151840-71818053659.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/200810/m/izdavanje-visnjica-namesten-dvosoban-50kvm-15-5425635819500-71792339307.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/231227/m/krnjaca-grge-andrijanovica-5425644020847-71806714611.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/140509/m/izdajem-nov-namesten-stan-u-krnjaci-3035583-3958319.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261209/m/prelepa-nova-garsonjera---ovca-5425648111731-71817977374.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261207/m/namesten-stan-u-borci-povrsine-50-m-5425648100564-71817947937.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261210/m/vracar-luksuzan-trosoban-stan-69-m-garaza-5425648118993-71817988445.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261217/m/nov-namesten-dvosoban-stan-45m2-ledine-parkin-5425648152859-71818056132.jpg"
+      ],
+      "image_url": "https://img.halooglasi.com//slike/oglasi/Thumbs/250916/m/lep-stan-na-malom-tasmajdanu-5425645370401-71813003441.jpg",
+      "expected_image_count": null,
+      "price_eur": 300,
+      "address": "Ilije Garašanina",
+      "neighborhood": "Tašmajdan",
+      "formatted_address": "Ilije Garašanina",
+      "approximate_location": true,
+      "lat": 44.8096581,
+      "lon": 20.4735693,
+      "area_m2": null,
+      "rooms": null,
+      "furnished": null,
+      "heating": null,
+      "average_minutes": 21.2,
+      "destination_averages": [
+        29.2,
+        13.2
+      ],
+      "worst_sample_minutes": 30.6,
+      "sample_times": [
+        "07:30",
+        "09:00",
+        "14:00",
+        "17:00"
+      ],
+      "route_samples": {
+        "0": [
+          28.8,
+          29.6,
+          27.6,
+          30.6
+        ],
+        "1": [
+          15.3,
+          14.2,
+          9.3,
+          14.2
+        ]
+      },
+      "routing_method": "Belgrade GTFS + approximate walking",
+      "first_seen_at": "2026-12-17T23:34:02.041840+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
+      "last_active_check_at": "2026-12-17T23:34:02.041840+01:00",
+      "last_gallery_refresh_at": "2026-12-17T23:34:02.041840+01:00"
     },
     {
       "id": "halo_oglasi:5425647899839",
@@ -6564,7 +6636,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-08T21:56:29.629013+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-08T21:56:29.629013+01:00",
       "last_gallery_refresh_at": "2026-12-08T21:56:29.629013+01:00"
     },
@@ -9092,7 +9164,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-08T00:45:23.697320+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-08T00:45:23.697320+01:00",
       "last_gallery_refresh_at": "2026-12-08T00:45:23.697320+01:00"
     },
@@ -12583,7 +12655,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-17T19:42:21.441012+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-17T19:42:21.441012+01:00",
       "last_gallery_refresh_at": "2026-12-17T19:42:21.441012+01:00"
     },
@@ -13923,7 +13995,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
       "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
     },
@@ -20141,7 +20213,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-17T14:50:38.132945+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-17T14:50:38.132945+01:00",
       "last_gallery_refresh_at": "2026-12-17T14:50:38.132945+01:00"
     },
@@ -21453,7 +21525,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-10-15T11:21:12.149959+02:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-10-15T11:21:12.149959+02:00",
       "last_gallery_refresh_at": "2026-10-15T11:21:12.149959+02:00"
     },
@@ -22804,7 +22876,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-03T12:59:02.600471+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-03T12:59:02.600471+01:00",
       "last_gallery_refresh_at": "2026-12-03T12:59:02.600471+01:00"
     },
@@ -24287,7 +24359,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
       "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
     },
@@ -24895,7 +24967,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-09-17T02:24:08.572951+02:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-09-17T02:24:08.572951+02:00",
       "last_gallery_refresh_at": "2026-09-17T02:24:08.572951+02:00"
     },
@@ -26875,7 +26947,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
       "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
     },
@@ -34894,7 +34966,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-09T20:20:45.998171+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-09T20:20:45.998171+01:00",
       "last_gallery_refresh_at": "2026-12-09T20:20:45.998171+01:00"
     },
@@ -36795,7 +36867,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-17T19:42:21.441012+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-17T19:42:21.441012+01:00",
       "last_gallery_refresh_at": "2026-12-17T19:42:21.441012+01:00"
     },
@@ -39729,7 +39801,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
       "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
     },
@@ -40140,7 +40212,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-17T14:50:38.132945+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-17T14:50:38.132945+01:00",
       "last_gallery_refresh_at": "2026-12-17T14:50:38.132945+01:00"
     },
@@ -40212,7 +40284,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-17T19:42:21.441012+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-17T19:42:21.441012+01:00",
       "last_gallery_refresh_at": "2026-12-17T19:42:21.441012+01:00"
     },
@@ -43302,7 +43374,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
       "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
     },
@@ -43374,7 +43446,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
       "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
     },
@@ -45282,7 +45354,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-17T01:39:15.661404+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-17T01:39:15.661404+01:00",
       "last_gallery_refresh_at": "2026-12-17T01:39:15.661404+01:00"
     },
@@ -49599,7 +49671,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-10-26T18:36:53.753664+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-10-26T18:36:53.753664+01:00",
       "last_gallery_refresh_at": "2026-10-26T18:36:53.753664+01:00"
     },
@@ -49671,7 +49743,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-17T14:50:38.132945+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-17T14:50:38.132945+01:00",
       "last_gallery_refresh_at": "2026-12-17T14:50:38.132945+01:00"
     },
@@ -49741,7 +49813,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-17T14:50:38.132945+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-17T14:50:38.132945+01:00",
       "last_gallery_refresh_at": "2026-12-17T14:50:38.132945+01:00"
     },
@@ -52258,6 +52330,78 @@
       "last_seen_in_search_at": "2026-10-06T04:53:50.009292+02:00",
       "last_active_check_at": "2026-10-03T12:40:20.205537+02:00",
       "last_gallery_refresh_at": "2026-10-03T12:40:20.205537+02:00"
+    },
+    {
+      "id": "halo_oglasi:5425648152962",
+      "source": "halo_oglasi",
+      "source_id": "5425648152962",
+      "title": "Odlična garsonjera,Karaburma, kod Pošte,mirna",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/odlicna-garsonjera-karaburma-kod-poste-mirna/5425648152962?kid=1",
+      "images": [
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261217/m/odlicna-garsonjera-karaburma-kod-poste-mirna-5425648152962-71818055854.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/not-edit.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/edit-yes.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/exit-draw.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/no-image.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/dugme-saznaj-vise.png",
+        "https://img.halooglasi.com/slike/promo/HO-strajk-3.jpg",
+        "https://img.halooglasi.com/slike/oglasi/Thumbs/261217/l/odlicna-garsonjera-karaburma-kod-poste-mirna-5425648152962-71818055854.jpg",
+        "https://img.halooglasi.com/slike/kategorije/nekretnine-share-image-2.png",
+        "https://img.halooglasi.com",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261217/m/karaburma-1-0-22-m-svi-troskovi-ukljuceni-5425648149034-71818049126.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261209/m/prelepa-nova-garsonjera---ovca-5425648111731-71817977374.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/241003/m/palilula-garsonjera-5425644848262-71809600716.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/250916/m/lep-stan-na-malom-tasmajdanu-5425645370401-71813003441.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261217/m/izdajem-namestenu-garsonjeru-na-karaburmi-5425643020914-71818046775.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261207/m/namesten-stan-u-borci-povrsine-50-m-5425648100564-71817947937.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/260607/m/izdajem-jednosoban-stan-na-calijama-5425647222040-71816006615.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/250303/m/kotez-jednoiposoban-stan-5425645290714-71810955564.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/260122/m/borca-jednosoban-stan-5425644371203-71814340837.jpg"
+      ],
+      "image_url": "https://img.halooglasi.com//slike/oglasi/Thumbs/261217/m/odlicna-garsonjera-karaburma-kod-poste-mirna-5425648152962-71818055854.jpg",
+      "expected_image_count": null,
+      "price_eur": 270,
+      "address": "Patrisa Lumumbe",
+      "neighborhood": "Karaburma",
+      "formatted_address": "Patrisa Lumumbe",
+      "approximate_location": true,
+      "lat": 44.8148885,
+      "lon": 20.5124932,
+      "area_m2": null,
+      "rooms": null,
+      "furnished": null,
+      "heating": null,
+      "average_minutes": 39.2,
+      "destination_averages": [
+        48.1,
+        30.3
+      ],
+      "worst_sample_minutes": 51.9,
+      "sample_times": [
+        "07:30",
+        "09:00",
+        "14:00",
+        "17:00"
+      ],
+      "route_samples": {
+        "0": [
+          48.6,
+          41.9,
+          51.9,
+          49.9
+        ],
+        "1": [
+          27.4,
+          28.4,
+          33.4,
+          31.9
+        ]
+      },
+      "routing_method": "Belgrade GTFS + approximate walking",
+      "first_seen_at": "2026-12-17T23:34:02.041840+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
+      "last_active_check_at": "2026-12-17T23:34:02.041840+01:00",
+      "last_gallery_refresh_at": "2026-12-17T23:34:02.041840+01:00"
     },
     {
       "id": "halo_oglasi:5425647327907",
@@ -57741,7 +57885,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-11-28T14:16:23.569888+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-11-28T14:16:23.569888+01:00",
       "last_gallery_refresh_at": "2026-11-28T14:16:23.569888+01:00"
     },
@@ -58696,6 +58840,83 @@
       "last_seen_in_search_at": "2026-11-22T17:24:45.728836+01:00",
       "last_active_check_at": "2026-11-22T17:24:45.728836+01:00",
       "last_gallery_refresh_at": "2026-11-22T17:24:45.728836+01:00"
+    },
+    {
+      "id": "oglasi_rs:03-3734622",
+      "source": "oglasi_rs",
+      "source_id": "03-3734622",
+      "title": "Vjekoslava Kovača – Cvetkova pijaca ID#54230",
+      "url": "https://www.oglasi.rs/oglas/03-3734622/vjekoslava-kovaca-cvetkova-pijaca-id-54230",
+      "images": [
+        "https://media.oglasi.rs/41519ff4-b2c6-4c65-9563-4106576d7dc8/medium-0-02-05-fd35de82ab62f546fc4d94feac1ccaff217a1c4bdd8956dab2c4f08168fb54a9_3f433f5179691926.jpg",
+        "https://media.oglasi.rs/41519ff4-b2c6-4c65-9563-4106576d7dc8/original-0-02-05-fd35de82ab62f546fc4d94feac1ccaff217a1c4bdd8956dab2c4f08168fb54a9_3f433f5179691926.jpg",
+        "https://media.oglasi.rs/41519ff4-b2c6-4c65-9563-4106576d7dc8/original-0-02-05-78f2c4ad9f4b19c858553280b804224991fe99a78256d8b5e1bcfcdd90766959_26fbaded3f83b38f.jpg",
+        "https://media.oglasi.rs/41519ff4-b2c6-4c65-9563-4106576d7dc8/original-0-02-05-02fb47aaa2d79a116630cd1fbc69dce25a9902cb45ac139fcf957903c783d05f_5fd486027b1f2a1b.jpg",
+        "https://media.oglasi.rs/41519ff4-b2c6-4c65-9563-4106576d7dc8/original-0-02-05-214b8f2c8d11a21323adca431aacaafb0980cd35312c45b71d5efc41bb0416ed_f7c41de0c8c5d838.jpg",
+        "https://media.oglasi.rs/41519ff4-b2c6-4c65-9563-4106576d7dc8/original-0-02-05-589b2cd109f52d78acceaffad7935fa881c20e07ccc5d563816cc9b6c99cd6ee_10b5f1d282059e62.jpg",
+        "https://media.oglasi.rs/41519ff4-b2c6-4c65-9563-4106576d7dc8/original-0-02-05-b8dfe3542af7fae27b792e7a35c5aaf3ef3e2b58c44f083c190f3495d6da69e3_c2e18dccbb0fcf73.jpg",
+        "https://media.oglasi.rs/41519ff4-b2c6-4c65-9563-4106576d7dc8/large-0-02-05-fd35de82ab62f546fc4d94feac1ccaff217a1c4bdd8956dab2c4f08168fb54a9_3f433f5179691926.jpg",
+        "https://media.oglasi.rs/41519ff4-b2c6-4c65-9563-4106576d7dc8/small-0-02-05-fd35de82ab62f546fc4d94feac1ccaff217a1c4bdd8956dab2c4f08168fb54a9_3f433f5179691926.jpg",
+        "https://media.oglasi.rs/41519ff4-b2c6-4c65-9563-4106576d7dc8/large-0-02-05-78f2c4ad9f4b19c858553280b804224991fe99a78256d8b5e1bcfcdd90766959_26fbaded3f83b38f.jpg",
+        "https://media.oglasi.rs/41519ff4-b2c6-4c65-9563-4106576d7dc8/medium-0-02-05-78f2c4ad9f4b19c858553280b804224991fe99a78256d8b5e1bcfcdd90766959_26fbaded3f83b38f.jpg",
+        "https://media.oglasi.rs/41519ff4-b2c6-4c65-9563-4106576d7dc8/small-0-02-05-78f2c4ad9f4b19c858553280b804224991fe99a78256d8b5e1bcfcdd90766959_26fbaded3f83b38f.jpg",
+        "https://media.oglasi.rs/41519ff4-b2c6-4c65-9563-4106576d7dc8/large-0-02-05-02fb47aaa2d79a116630cd1fbc69dce25a9902cb45ac139fcf957903c783d05f_5fd486027b1f2a1b.jpg",
+        "https://media.oglasi.rs/41519ff4-b2c6-4c65-9563-4106576d7dc8/medium-0-02-05-02fb47aaa2d79a116630cd1fbc69dce25a9902cb45ac139fcf957903c783d05f_5fd486027b1f2a1b.jpg",
+        "https://media.oglasi.rs/41519ff4-b2c6-4c65-9563-4106576d7dc8/small-0-02-05-02fb47aaa2d79a116630cd1fbc69dce25a9902cb45ac139fcf957903c783d05f_5fd486027b1f2a1b.jpg",
+        "https://media.oglasi.rs/41519ff4-b2c6-4c65-9563-4106576d7dc8/large-0-02-05-214b8f2c8d11a21323adca431aacaafb0980cd35312c45b71d5efc41bb0416ed_f7c41de0c8c5d838.jpg",
+        "https://media.oglasi.rs/41519ff4-b2c6-4c65-9563-4106576d7dc8/medium-0-02-05-214b8f2c8d11a21323adca431aacaafb0980cd35312c45b71d5efc41bb0416ed_f7c41de0c8c5d838.jpg",
+        "https://media.oglasi.rs/41519ff4-b2c6-4c65-9563-4106576d7dc8/small-0-02-05-214b8f2c8d11a21323adca431aacaafb0980cd35312c45b71d5efc41bb0416ed_f7c41de0c8c5d838.jpg",
+        "https://media.oglasi.rs/41519ff4-b2c6-4c65-9563-4106576d7dc8/large-0-02-05-589b2cd109f52d78acceaffad7935fa881c20e07ccc5d563816cc9b6c99cd6ee_10b5f1d282059e62.jpg",
+        "https://media.oglasi.rs/41519ff4-b2c6-4c65-9563-4106576d7dc8/medium-0-02-05-589b2cd109f52d78acceaffad7935fa881c20e07ccc5d563816cc9b6c99cd6ee_10b5f1d282059e62.jpg",
+        "https://media.oglasi.rs/41519ff4-b2c6-4c65-9563-4106576d7dc8/small-0-02-05-589b2cd109f52d78acceaffad7935fa881c20e07ccc5d563816cc9b6c99cd6ee_10b5f1d282059e62.jpg",
+        "https://media.oglasi.rs/41519ff4-b2c6-4c65-9563-4106576d7dc8/large-0-02-05-b8dfe3542af7fae27b792e7a35c5aaf3ef3e2b58c44f083c190f3495d6da69e3_c2e18dccbb0fcf73.jpg",
+        "https://media.oglasi.rs/41519ff4-b2c6-4c65-9563-4106576d7dc8/medium-0-02-05-b8dfe3542af7fae27b792e7a35c5aaf3ef3e2b58c44f083c190f3495d6da69e3_c2e18dccbb0fcf73.jpg",
+        "https://media.oglasi.rs/41519ff4-b2c6-4c65-9563-4106576d7dc8/small-0-02-05-b8dfe3542af7fae27b792e7a35c5aaf3ef3e2b58c44f083c190f3495d6da69e3_c2e18dccbb0fcf73.jpg"
+      ],
+      "image_url": "https://media.oglasi.rs/41519ff4-b2c6-4c65-9563-4106576d7dc8/medium-0-02-05-fd35de82ab62f546fc4d94feac1ccaff217a1c4bdd8956dab2c4f08168fb54a9_3f433f5179691926.jpg",
+      "expected_image_count": null,
+      "price_eur": 300,
+      "address": "Vjekoslava Kovača",
+      "neighborhood": "Cvetkova pijaca",
+      "formatted_address": "Vjekoslava Kovača",
+      "approximate_location": true,
+      "lat": 44.7934263,
+      "lon": 20.5040125,
+      "area_m2": 22.0,
+      "rooms": "Jednosoban",
+      "furnished": true,
+      "heating": "Gradsko",
+      "average_minutes": 40.4,
+      "destination_averages": [
+        48.6,
+        32.1
+      ],
+      "worst_sample_minutes": 51.6,
+      "sample_times": [
+        "07:30",
+        "09:00",
+        "14:00",
+        "17:00"
+      ],
+      "route_samples": {
+        "0": [
+          48.6,
+          50.6,
+          43.6,
+          51.6
+        ],
+        "1": [
+          34.4,
+          30.4,
+          31.9,
+          31.9
+        ]
+      },
+      "routing_method": "Belgrade GTFS + approximate walking",
+      "first_seen_at": "2026-12-17T23:34:02.041840+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
+      "last_active_check_at": "2026-12-17T23:34:02.041840+01:00",
+      "last_gallery_refresh_at": "2026-12-17T23:34:02.041840+01:00"
     },
     {
       "id": "halo_oglasi:5425647966041",
@@ -62369,7 +62590,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
       "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
     },
@@ -63695,7 +63916,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-17T01:39:15.661404+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-17T01:39:15.661404+01:00",
       "last_gallery_refresh_at": "2026-12-17T01:39:15.661404+01:00"
     },
@@ -64567,7 +64788,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
       "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
     },
@@ -67681,7 +67902,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-17T19:42:21.441012+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-17T19:42:21.441012+01:00",
       "last_gallery_refresh_at": "2026-12-17T19:42:21.441012+01:00"
     },
@@ -70333,7 +70554,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
       "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
     },
@@ -74677,7 +74898,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-17T01:39:15.661404+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-17T01:39:15.661404+01:00",
       "last_gallery_refresh_at": "2026-12-17T01:39:15.661404+01:00"
     },
@@ -75486,7 +75707,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-10T09:23:07.064225+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-10T09:23:07.064225+01:00",
       "last_gallery_refresh_at": "2026-12-10T09:23:07.064225+01:00"
     },
@@ -82983,7 +83204,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-17T07:41:31.008180+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-17T07:41:31.008180+01:00",
       "last_gallery_refresh_at": "2026-12-17T07:41:31.008180+01:00"
     },
@@ -85328,7 +85549,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
       "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
     },
@@ -88144,7 +88365,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
       "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
     },
@@ -94266,7 +94487,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
       "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
     },
@@ -94482,7 +94703,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
       "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
     },
@@ -94720,7 +94941,7 @@
       "first_seen_at": "2026-11-14T17:38:04.011888+01:00",
       "last_seen_in_search_at": "2026-11-16T07:10:33.610131+01:00",
       "last_active_check_at": "2026-11-14T17:38:04.011888+01:00",
-      "last_gallery_refresh_at": "2026-12-17T14:50:38.132945+01:00"
+      "last_gallery_refresh_at": "2026-12-17T23:34:02.041840+01:00"
     },
     {
       "id": "halo_oglasi:5425647958262",
@@ -95134,6 +95355,78 @@
       "last_seen_in_search_at": "2026-11-12T17:20:46.018440+01:00",
       "last_active_check_at": "2026-11-11T00:30:44.146980+01:00",
       "last_gallery_refresh_at": "2026-11-11T00:30:44.146980+01:00"
+    },
+    {
+      "id": "halo_oglasi:5425648152281",
+      "source": "halo_oglasi",
+      "source_id": "5425648152281",
+      "title": "Žarkovo centar Trgovačka 38m2 namešten",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/zarkovo-centar-trgovacka-38m2-namesten/5425648152281",
+      "images": [
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261217/m/zarkovo-centar-trgovacka-38m2-namesten-5425648152281-71818056805.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/not-edit.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/edit-yes.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/exit-draw.png",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/no-image.jpg",
+        "https://smsprint.halooglasi.com/Content/Quiddita/Widgets/Product/Stylesheets/img/dugme-saznaj-vise.png",
+        "https://img.halooglasi.com/slike/promo/HO-strajk-3.jpg",
+        "https://img.halooglasi.com/slike/oglasi/Thumbs/261217/l/zarkovo-centar-trgovacka-38m2-namesten-5425648152281-71818056805.jpg",
+        "https://img.halooglasi.com/slike/kategorije/nekretnine-share-image-2.png",
+        "https://img.halooglasi.com",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261203/m/zarkovo-40m2-5425648082757-71817913391.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/250507/m/1-5-stan-u-porucnika-spasica-i-masere-5425645523418-71811598613.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261213/m/preleppogled-filmskigrad-kosutnjak-fakultetsp-5425644583907-71818013594.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261215/m/ljeska-2-0-mereno-50m2-id17296-5425648142201-71818034758.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261116/m/izdaje-se-stan-40m-julino-brdo-terasa-ostava-5425647973566-71817725481.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/260408/m/komforan-jednoiposoban-stan-5425647005701-71815357817.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261214/m/garsonjera-kod-lidla-u-zelezniku-5425648134761-71818022244.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/210813/m/izdajem-namesten-stan-na-kosutnjaku-5425636914580-71796850451.jpg",
+        "https://img.halooglasi.com//slike/oglasi/Thumbs/261117/m/izdajem-stan-5425647999550-71817741020.jpg"
+      ],
+      "image_url": "https://img.halooglasi.com//slike/oglasi/Thumbs/261217/m/zarkovo-centar-trgovacka-38m2-namesten-5425648152281-71818056805.jpg",
+      "expected_image_count": null,
+      "price_eur": 400,
+      "address": "Trgovačka",
+      "neighborhood": "Žarkovo",
+      "formatted_address": "Trgovačka",
+      "approximate_location": true,
+      "lat": 44.7571947,
+      "lon": 20.4150796,
+      "area_m2": null,
+      "rooms": null,
+      "furnished": true,
+      "heating": null,
+      "average_minutes": 46.6,
+      "destination_averages": [
+        55.6,
+        37.6
+      ],
+      "worst_sample_minutes": 59.6,
+      "sample_times": [
+        "07:30",
+        "09:00",
+        "14:00",
+        "17:00"
+      ],
+      "route_samples": {
+        "0": [
+          55.8,
+          59.6,
+          54.6,
+          52.6
+        ],
+        "1": [
+          36.4,
+          38.4,
+          37.4,
+          38.4
+        ]
+      },
+      "routing_method": "Belgrade GTFS + approximate walking",
+      "first_seen_at": "2026-12-17T23:34:02.041840+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
+      "last_active_check_at": "2026-12-17T23:34:02.041840+01:00",
+      "last_gallery_refresh_at": "2026-12-17T23:34:02.041840+01:00"
     },
     {
       "id": "halo_oglasi:5425634515557",
@@ -95920,7 +96213,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-17T14:50:38.132945+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-17T14:50:38.132945+01:00",
       "last_gallery_refresh_at": "2026-12-17T14:50:38.132945+01:00"
     },
@@ -96343,7 +96636,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-11-26T22:59:31.345467+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-11-26T22:59:31.345467+01:00",
       "last_gallery_refresh_at": "2026-11-26T22:59:31.345467+01:00"
     },
@@ -99396,7 +99689,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-17T01:39:15.661404+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-17T01:39:15.661404+01:00",
       "last_gallery_refresh_at": "2026-12-17T01:39:15.661404+01:00"
     },
@@ -104789,7 +105082,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-17T14:50:38.132945+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-17T14:50:38.132945+01:00",
       "last_gallery_refresh_at": "2026-12-17T14:50:38.132945+01:00"
     },
@@ -104852,7 +105145,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-17T19:42:21.441012+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-17T19:42:21.441012+01:00",
       "last_gallery_refresh_at": "2026-12-17T19:42:21.441012+01:00"
     },
@@ -105533,7 +105826,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
       "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
     },
@@ -107172,7 +107465,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-17T14:50:38.132945+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-17T14:50:38.132945+01:00",
       "last_gallery_refresh_at": "2026-12-17T14:50:38.132945+01:00"
     },
@@ -107237,7 +107530,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-17T19:42:21.441012+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-17T19:42:21.441012+01:00",
       "last_gallery_refresh_at": "2026-12-17T19:42:21.441012+01:00"
     },
@@ -110016,7 +110309,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
       "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
     },
@@ -110160,7 +110453,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-11-30T23:56:36.852168+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-11-30T23:56:36.852168+01:00",
       "last_gallery_refresh_at": "2026-11-30T23:56:36.852168+01:00"
     },
@@ -113601,7 +113894,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-10-17T19:01:45.577023+02:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-10-17T19:01:45.577023+02:00",
       "last_gallery_refresh_at": "2026-10-17T19:01:45.577023+02:00"
     },
@@ -116013,7 +116306,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-11-27T23:38:18.647508+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-11-27T23:38:18.647508+01:00",
       "last_gallery_refresh_at": "2026-11-27T23:38:18.647508+01:00"
     },
@@ -117554,7 +117847,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
       "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
     },
@@ -118611,7 +118904,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-17T19:42:21.441012+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-17T19:42:21.441012+01:00",
       "last_gallery_refresh_at": "2026-12-17T19:42:21.441012+01:00"
     },
@@ -119096,7 +119389,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-17T01:39:15.661404+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-17T01:39:15.661404+01:00",
       "last_gallery_refresh_at": "2026-12-17T01:39:15.661404+01:00"
     },
@@ -119513,7 +119806,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-17T14:50:38.132945+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-17T14:50:38.132945+01:00",
       "last_gallery_refresh_at": "2026-12-17T14:50:38.132945+01:00"
     },
@@ -121773,7 +122066,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-17T14:50:38.132945+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-17T14:50:38.132945+01:00",
       "last_gallery_refresh_at": "2026-12-17T14:50:38.132945+01:00"
     },
@@ -121832,7 +122125,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-17T14:50:38.132945+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-17T14:50:38.132945+01:00",
       "last_gallery_refresh_at": "2026-12-17T14:50:38.132945+01:00"
     },
@@ -125126,7 +125419,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-06T20:11:51.991774+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-06T20:11:51.991774+01:00",
       "last_gallery_refresh_at": "2026-12-06T20:11:51.991774+01:00"
     },
@@ -132009,7 +132302,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-17T01:39:15.661404+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-17T01:39:15.661404+01:00",
       "last_gallery_refresh_at": "2026-12-17T01:39:15.661404+01:00"
     },
@@ -132080,7 +132373,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-03T12:59:02.600471+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-03T12:59:02.600471+01:00",
       "last_gallery_refresh_at": "2026-12-03T12:59:02.600471+01:00"
     },
@@ -133537,7 +133830,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-17T14:50:38.132945+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-17T14:50:38.132945+01:00",
       "last_gallery_refresh_at": "2026-12-17T14:50:38.132945+01:00"
     },
@@ -134812,7 +135105,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
       "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
     },
@@ -135704,7 +135997,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-09-07T22:47:48.604139+02:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-09-07T22:47:48.604139+02:00",
       "last_gallery_refresh_at": "2026-09-07T22:47:48.604139+02:00"
     },
@@ -138440,7 +138733,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-08T00:45:23.697320+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-08T00:45:23.697320+01:00",
       "last_gallery_refresh_at": "2026-12-08T00:45:23.697320+01:00"
     },
@@ -139860,7 +140153,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-04T08:47:12.491800+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-04T08:47:12.491800+01:00",
       "last_gallery_refresh_at": "2026-12-04T08:47:12.491800+01:00"
     },
@@ -141571,7 +141864,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
       "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
     },
@@ -143254,7 +143547,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-12-16T19:51:30.406514+01:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-12-16T19:51:30.406514+01:00",
       "last_gallery_refresh_at": "2026-12-16T19:51:30.406514+01:00"
     },
@@ -144267,7 +144560,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-09-29T15:04:47.991785+02:00",
-      "last_seen_in_search_at": "2026-09-30T09:19:22.740103+02:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-09-29T15:04:47.991785+02:00",
       "last_gallery_refresh_at": "2026-09-29T15:04:47.991785+02:00"
     },
@@ -147222,7 +147515,7 @@
       },
       "routing_method": "Belgrade GTFS + approximate walking",
       "first_seen_at": "2026-09-22T14:51:16.227022+02:00",
-      "last_seen_in_search_at": "2026-12-17T19:42:21.441012+01:00",
+      "last_seen_in_search_at": "2026-12-17T23:34:02.041840+01:00",
       "last_active_check_at": "2026-09-22T14:51:16.227022+02:00",
       "last_gallery_refresh_at": "2026-09-22T14:51:16.227022+02:00"
     },
